@@ -5,10 +5,14 @@
   "nav": {
     "label": "Principal",
     "home": "Lecciones",
-    "skip": "Ir al contenido"
+    "skip": "Ir al contenido",
+    "player": "Reproductor",
+    "tuner": "Afinador",
+    "theory": "Teoría para tocar",
+    "words": "Palabras"
   },
   "settings": {
-    "title": "Ajustes",
+    "title": "Menú y ajustes",
     "language": "Idioma",
     "light": "Luces",
     "accents": {
@@ -32,11 +36,22 @@
     "map": "21 lecciones, 21 trastes",
     "mapHelp": "El mástil de una guitarra eléctrica tiene unos 21 trastes, que son las barritas de metal que lo cruzan. Este curso tiene una lección por traste. Las cuerdas se van encendiendo a medida que avanzás.",
     "stage": "Etapa {n}: {name}",
-    "done": "Terminada"
+    "done": "Terminada",
+    "tools": "En cualquier momento"
   },
   "lesson": {
     "number": "Lección {n} de {total}",
-    "writing": "Esta lección se está escribiendo en este momento."
+    "practice": "Ahora tocalo",
+    "end": "Final de la lección",
+    "around": "Lección anterior y siguiente",
+    "notDone": "¿Ya está?",
+    "notDoneText": "Contestá las dos preguntas y la lección se marca sola. También podés marcarla a mano y volver cuando quieras.",
+    "doneTitle": "Lección terminada",
+    "doneText": "Un traste más encendido. Si todavía no te sale limpio, es normal: volvé mañana cinco minutos.",
+    "markDone": "Marcar como terminada",
+    "undo": "Marcar como no terminada",
+    "next": "Lo que sigue: {title}",
+    "finish": "Ver todo el mástil encendido"
   },
   "neck": {
     "live": "El mástil, con las notas que están sonando",
@@ -82,5 +97,87 @@
     "title": "En este traste no hay nada",
     "text": "Esa página no existe o el enlace está roto.",
     "home": "Volver a las lecciones"
+  },
+  "quiz": {
+    "title": "Dos preguntas",
+    "help": "Sin nota y sin apuro. Si le errás, probás de nuevo.",
+    "tapped": "Esa es la cuerda {string}, traste {fret}: {note}.",
+    "part": "Eso es: {part}.",
+    "listen": "Escuchar"
+  },
+  "tutor": {
+    "title": "Practicá con el tutor",
+    "score": "El juego tutor escucha tu guitarra de verdad, te espera y te dice qué nota corregir.",
+    "tuner": "El juego tiene su propio afinador, y lo revisa antes de que toques.",
+    "audio": "En el juego, esta misma prueba elige la entrada y mide el retraso de tu computadora.",
+    "camera": "En el juego, la cámara te muestra si se ve el mástil entero.",
+    "open": "Abrir esta lección en el juego",
+    "install": "Se abre solo si el juego está corriendo en esta computadora.",
+    "how": "Cómo instalarlo"
+  },
+  "studio": {
+    "title": "Reproductor",
+    "help": "Cualquier ejercicio del curso, o una partitura tuya. También abre las que hace el juego tutor.",
+    "choose": "¿Qué tocamos?",
+    "mine": "Mías",
+    "course": "Del curso",
+    "import": "Abrir un archivo",
+    "forget": "Sacar de mi lista",
+    "notKept": "Se abrió, pero este navegador no tiene lugar para recordarla. Guardá el archivo.",
+    "draft": "Es una transcripción automática, un borrador. Las notas con ? son las dudosas.",
+    "problems": {
+      "big": "Ese archivo es demasiado grande para ser una partitura.",
+      "json": "Ese archivo no es una partitura. Hace falta un .json hecho por este sitio o por el juego tutor.",
+      "version": "Esa partitura usa un formato más nuevo que el que entiende esta página.",
+      "invalid": "La partitura tiene un error, así que no la abrimos."
+    },
+    "save": "Llevátela",
+    "saveHelp": "La partitura se abre en el juego tutor. La tablatura de texto se lee en cualquier lado. El MIDI sirve para otros programas de música.",
+    "json": "Partitura (.json)",
+    "text": "Tablatura (.txt)"
+  },
+  "video": {
+    "title": "Con un video de YouTube",
+    "help": "La tablatura sigue al video. Solo coincide si la partitura es de esa misma grabación.",
+    "label": "Dirección del video",
+    "add": "Agregar",
+    "wrong": "Eso no parece una dirección de YouTube.",
+    "failed": "No se pudo abrir el video. Puede que no permita verse fuera de YouTube.",
+    "align": "Pausá el video justo donde empieza el compás 1 y apretá el botón. Después ajustá fino.",
+    "here": "El compás 1 empieza acá",
+    "earlier": "Un poquito antes",
+    "later": "Un poquito después",
+    "remove": "Sacar el video"
+  },
+  "tools": {
+    "tunerHelp": "Afiná antes de cada sesión. Es un minuto, y todo lo que toques después suena mejor.",
+    "firstTime": "¿Primera vez?",
+    "tunerLesson": "Hacé la lección de afinación",
+    "theoryHelp": "La teoría es lo que explica por qué algo suena bien. Acá se juega, no se estudia.",
+    "wordsHelp": "Todas las palabras de guitarra del curso, explicadas en una oración, con su nombre en inglés.",
+    "tab": {
+      "title": "Decodificador de tablatura",
+      "text": "Seis líneas y unos números. Tocá cada uno y encontralo en el mástil."
+    },
+    "beat": {
+      "title": "Grilla de ritmo",
+      "text": "Un compás en dieciséis cuadraditos. Prendelos e inventá un ritmo."
+    },
+    "notes": {
+      "title": "Las notas del mástil",
+      "text": "Subir un traste es subir un [[halfStep|semitono]]. Fijate dónde no hay sostenido, y qué pasa en el traste 12."
+    },
+    "power": {
+      "title": "Quintas que se mueven",
+      "text": "Una forma y doce acordes. Buscá E5, G5, A5 y C5."
+    },
+    "chords": {
+      "title": "Acordes abiertos",
+      "text": "Tocalos cuerda por cuerda, y escuchá lo que hace un dedo mal puesto."
+    },
+    "scale": {
+      "title": "La escala del rock",
+      "text": "La caja de los solos. Movela y fijate qué nota es la casa."
+    }
   }
 }

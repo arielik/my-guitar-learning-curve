@@ -4,6 +4,7 @@ const line = { fill: 'none', stroke: 'currentColor', strokeWidth: 2, strokeLinec
 
 const SHAPES = {
   pick: <path fill="currentColor" d="M12 21C7.500 16.500 4 12 4 7.800 4 5 7.500 3.500 12 3.500S20 5 20 7.800C20 12 16.500 16.500 12 21Z" />,
+  menu: <path {...line} d="M4 7h16M4 12h16M4 17h16" />,
   knob: <g {...line}><circle cx="12" cy="12" r="6.500" /><path d="M12 12 15 7.500M4 19.500l1.500-1.500M20 19.500 18.500 18M12 2.500v1M3 9.500l1 .4M21 9.500l-1 .4" /></g>,
   check: <path {...line} strokeWidth={3} d="m5 12.500 4.500 4.500L19 7.500" />,
   play: <path fill="currentColor" d="M7 4.500v15l12.500-7.500z" />,

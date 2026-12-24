@@ -8,9 +8,11 @@ Both apps read the same `shared/` folder: the score format, the 21 lessons, the 
 
 - [x] **Online and bilingual.** Lesson map in both languages, shared data with its checks, automatic deploy.
 - [x] **Player.** Every exercise plays with tab, neck, both hands, loop and speed, on a computer and on a phone.
-- [ ] **Stages 1 to 3.** Anatomy, tuner and the first eleven lessons, with demonstrations and checks.
-- [ ] **Stages 4 to 6.** The other ten lessons and the theory toys.
-- [ ] **Import, export and YouTube.** A score exported by the game opens here and plays the same.
+- [x] **Stages 1 to 3.** Anatomy, tuner and the first eleven lessons, with demonstrations and checks.
+- [x] **Stages 4 to 6.** The other ten lessons and the theory toys.
+- [x] **Import and export.** Scores open from and save to `.json`, plus text tab and MIDI.
+- [ ] **YouTube, checked for real.** The tab follows a video. Built and tested against a simulated player only; it still needs a try with a real video.
+- [ ] **Tuner, checked for real.** It reads a simulated string to a tenth of a hertz; it still needs a real guitar and a Mac microphone.
 
 ## Rules
 

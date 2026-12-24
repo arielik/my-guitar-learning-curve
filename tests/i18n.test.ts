@@ -14,9 +14,9 @@ function flatten(value: unknown, path = ''): [string, string][] {
 
 /** Peninsular or "tú" forms that must not reach an Argentine reader. */
 const NOT_ARGENTINE = [
-  /\btú\b/i, /\bvosotros\b/i, /\bpuedes\b/i, /\btienes\b/i, /\bquieres\b/i, /\beres\b/i, /\bpulsa\b/i, /\bhaz\b/i,
-  /\btoca (tu|la|el|una|un|las|los|cada|esta|este)\b/i, /\bescucha (tu|la|el|una|un|las|los|cómo)\b/i, /\bprueba\b/i, /\bmueve\b/i,
-  /\bpastillas?\b/i, /\bpon (tu|la|el)\b/i, /\bafina (tu|la|el)\b/i, /\bordenador\b/i, /\bvale\b/i, /\baquí\b/i, /\bempieza\b/i, /\bcontigo\b/i, /\bti\b/i,
+  /(?<!\p{L})(tú|vosotros|vuestr[oa]s?|puedes|tienes|quieres|eres|sabes|haces|pulsa|haz|contigo|ti|aquí|ordenador|vale|pastillas?)(?!\p{L})/iu,
+  // Commands to "tú", at the start of a sentence. In the middle, the same words are usually just verbs or nouns.
+  /(^|[.:!?…] |¡)(Toca|Escucha|Mueve|Prueba|Empieza|Pon|Afina|Usa|Elige|Mira|Arrastra|Cuenta|Baja|Sube|Deja|Vuelve|Apoya|Pisa|Repite|Intenta|Abre|Practica|Sigue|Busca|Piensa|Recuerda)(?!\p{L}| (previa|se|de)(?!\p{L}))/u,
 ];
 
 describe.each(pairs)('texts in src/i18n/%s', (folder) => {

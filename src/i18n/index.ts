@@ -2,8 +2,13 @@ import { useMemo } from 'react';
 import glossary from '../../shared/glossary.json';
 import { noteName, type Localized } from '../lib/score';
 import { useSettings, type Lang } from '../lib/settings';
-import en from './en.json';
-import es from './es.json';
+import siteEn from './en.json';
+import siteEs from './es.json';
+import widgetsEn from './widgets/en.json';
+import widgetsEs from './widgets/es.json';
+
+const en = { ...siteEn, ...widgetsEn };
+const es: typeof en = { ...siteEs, ...widgetsEs };
 
 type Leaves<T, P extends string = ''> = {
   [K in keyof T & string]: T[K] extends string ? `${P}${K}` : Leaves<T[K], `${P}${K}.`>;

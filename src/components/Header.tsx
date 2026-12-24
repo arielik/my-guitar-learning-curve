@@ -6,7 +6,12 @@ import { Icon } from './Icon';
 
 const ACCENTS: Accent[] = ['gold', 'cyan', 'amber'];
 const DOT: Record<Accent, string> = { gold: '#ffc53d', cyan: '#3fe3ea', amber: '#ff8b3d' };
-const LINKS = [] as const satisfies readonly { path: string; key: 'nav.home' }[];
+export const LINKS = [
+  { path: 'player', key: 'nav.player' },
+  { path: 'tuner', key: 'nav.tuner' },
+  { path: 'theory', key: 'nav.theory' },
+  { path: 'words', key: 'nav.words' },
+] as const;
 
 export function Header() {
   const { t, lang } = useI18n();
@@ -72,10 +77,16 @@ function SettingsMenu() {
     <div ref={box} className="relative">
       <button ref={button} type="button" aria-expanded={open} aria-label={t('settings.title')} onClick={() => setOpen(!open)}
         className="border-line hover:border-smoke grid size-10 place-items-center rounded-lg border">
-        <Icon name="knob" className="size-5" />
+        <Icon name="menu" className="size-5 md:hidden" />
+        <Icon name="knob" className="size-5 max-md:hidden" />
       </button>
       {open && (
-        <div className="panel absolute right-0 mt-2 w-72 space-y-5 p-4 shadow-2xl">
+        <div className="panel absolute right-0 mt-2 max-h-[80dvh] w-72 space-y-5 overflow-y-auto p-4 shadow-2xl">
+          <nav aria-label={t('nav.label')} className="border-line grid border-b pb-3 md:hidden">
+            {[{ path: '', key: 'nav.home' } as const, ...LINKS].map(({ path, key }) => (
+              <a key={path} href={`#/${path}`} onClick={() => setOpen(false)} className="hover:bg-cab-2 flex min-h-11 items-center rounded-md px-2 font-semibold">{t(key)}</a>
+            ))}
+          </nav>
           <fieldset>
             <legend className="mb-2 font-semibold">{t('settings.light')}</legend>
             <div className="grid gap-1">

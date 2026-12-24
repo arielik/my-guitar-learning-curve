@@ -15,6 +15,8 @@ export interface PluckOptions {
   soft?: boolean;
   accent?: boolean;
   pickup?: Pickup;
+  /** Humbucker instead of single-coil. */
+  double?: boolean;
   tone?: Tone;
   /** Glide into the note from this pitch. */
   slideFrom?: number;
@@ -137,12 +139,12 @@ export const audioNow = () => rig?.ctx.currentTime ?? 0;
 /** How far behind the clock the ears are, so that drawings can wait for the sound. */
 export const audioLatency = () => (rig ? rig.ctx.outputLatency || rig.ctx.baseLatency || 0 : 0);
 
-function bufferFor(ctx: BaseAudioContext, midi: number, seconds: number, damping: Damping, soft: boolean, pickup: Pickup): AudioBuffer {
+function bufferFor(ctx: BaseAudioContext, midi: number, seconds: number, damping: Damping, soft: boolean, pickup: Pickup, double: boolean): AudioBuffer {
   const length = damping === 'open' ? (seconds <= 1.6 ? 2 : seconds <= 3.6 ? 4 : 8) : 1;
-  const key = `${midi}/${length}/${damping}/${soft}/${pickup}`;
+  const key = `${midi}/${length}/${damping}/${soft}/${pickup}/${double}`;
   let buffer = buffers.get(key);
   if (!buffer) {
-    const samples = renderString(midi, ctx.sampleRate, length, { damping, soft, pickup });
+    const samples = renderString(midi, ctx.sampleRate, length, { damping, soft, pickup, double });
     buffer = ctx.createBuffer(1, samples.length, ctx.sampleRate);
     buffer.copyToChannel(samples, 0);
     buffers.set(key, buffer);
@@ -152,10 +154,10 @@ function bufferFor(ctx: BaseAudioContext, midi: number, seconds: number, damping
 
 export function pluck(midi: number, options: PluckOptions = {}): Voice {
   const { ctx, amps } = getRig();
-  const { duration = 2, damping = 'open', soft = false, accent = false, pickup = 'bridge', slideFrom, bend, vibrato, gain = 1, knob = 1 } = options;
+  const { duration = 2, damping = 'open', soft = false, accent = false, pickup = 'bridge', double = false, slideFrom, bend, vibrato, gain = 1, knob = 1 } = options;
   const when = Math.max(options.when ?? 0, ctx.currentTime + 0.005);
   const source = ctx.createBufferSource();
-  source.buffer = bufferFor(ctx, midi, duration, damping, soft, pickup);
+  source.buffer = bufferFor(ctx, midi, duration, damping, soft, pickup, double);
 
   const rate = source.playbackRate;
   rate.setValueAtTime(1, when);
@@ -247,4 +249,11 @@ export async function audition(midi: number | readonly number[], options: Omit<P
   const { strum = 0.018, ...rest } = options;
   const all = typeof midi === 'number' ? [midi] : midi;
   all.forEach((pitch, i) => pluck(pitch, { ...rest, when: ctx.currentTime + 0.01 + i * strum }));
+}
+
+/** A short run of notes after a tap, each with its own delay in seconds, on the audio clock. */
+export async function phrase(notes: readonly ({ midi: number; at: number } & Omit<PluckOptions, 'when'>)[]): Promise<void> {
+  const ctx = await wake();
+  const start = ctx.currentTime + 0.01;
+  for (const { midi, at, ...options } of notes) pluck(midi, { ...options, when: start + at });
 }

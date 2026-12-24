@@ -1,0 +1,240 @@
+{
+  "meet-the-guitar": {
+    "steps": {
+      "s1": { "title": "Primero, elegí la tuya", "text": "Todas las guitarras eléctricas funcionan igual, pero no todas se ven ni suenan igual. **Elegí la que tenés**, o la que soñás, y leé para qué es buena. De acá en adelante, los dibujos del curso la van a usar." },
+      "s2": { "title": "Cómo se llama cada cosa", "text": "No hace falta que te lo aprendas hoy. Tocá las partes, escuchá las que suenan y volvé cada vez que una palabra te frene. Las palabras subrayadas con puntitos, como [[fret|traste]], se explican solas cuando las tocás." },
+      "s3": { "title": "Seis cuerdas, contadas desde la fina", "text": "La cuerda **1** es la más fina y la **6** la más gruesa. Parece al revés, y todo el mundo se acostumbra.\n\nEl dibujo muestra lo que ves cuando te inclinás sobre tu propia guitarra: la cuerda gruesa, la que tenés más cerca de la cara, queda abajo. Las tablaturas también se dibujan así." }
+    },
+    "quiz": {
+      "q1": { "ask": "Tocá el puente.", "yes": "Ese es. Ahí terminan las cuerdas, y ahí vas a apoyar la palma para apagarlas.", "no": "Buscalo en el cuerpo, en la punta donde terminan las cuerdas." },
+      "q2": { "ask": "Tocá la cuerda 6 en el mástil.", "yes": "Bien: la más gruesa, la más grave, la número 6.", "no": "La 6 es la más gruesa." }
+    }
+  },
+  "sit-hold-pick": {
+    "steps": {
+      "s1": { "title": "Antes de tocar, acomodate", "text": "Casi todos los dolores del principio vienen de la silla, no de la guitarra. Tocá cada número y copialo con tu cuerpo.", "tip": "Si algo te duele, pará, sacudí las manos y arrancá de nuevo. Que ardan las yemas es normal las primeras semanas. Que duela la muñeca o la espalda, no." },
+      "s2": { "title": "La púa", "text": "La [[pick|púa]] se agarra entre el pulgar y el costado del índice. Pasá por los tres pasos y después buscá cuánta punta tiene que asomar." },
+      "s3": { "title": "Tus dedos tienen número", "text": "La mano del mástil usa cuatro dedos, y en todas las lecciones los vamos a llamar por su número. El pulgar no cuenta: se queda detrás del mástil." },
+      "s4": { "title": "Ahora vos", "text": "Agarrá la guitarra y andá tildando.", "checks": { "a": "Estoy en una silla sin apoyabrazos, y la guitarra no se mueve cuando suelto el mástil.", "b": "Le di diez veces a la cuerda más gruesa, hacia abajo, y la púa no se me giró.", "c": "Lo hice otra vez, con los hombros sueltos." } }
+    },
+    "quiz": {
+      "q1": { "ask": "¿Cuánta púa tiene que asomar?", "a": "Unos pocos milímetros", "b": "La mitad", "c": "Lo más que se pueda", "yes": "Sí. Con poca punta no se dobla ni se engancha.", "no": "Cuanto más asoma, más se dobla y se engancha." },
+      "q2": { "ask": "¿Qué hace el pulgar detrás del mástil?", "a": "Aprieta fuerte", "b": "Descansa ahí", "c": "Queda en el aire", "yes": "Exacto. La guitarra la sostienen la pierna y el brazo.", "no": "Está en contacto, pero no aprieta." }
+    }
+  },
+  "get-a-sound": {
+    "steps": {
+      "s1": { "title": "De dónde sale el sonido", "text": "Una guitarra eléctrica sin enchufar casi no suena. Sus [[pickup|micrófonos]] sienten las cuerdas y mandan esa señal a un [[amp|equipo (amplificador)]]. Escuchá las mismas cuerdas a lo largo del camino." },
+      "s2": { "title": "Enchufala, en este orden", "text": "La regla es simple: **se conecta con el volumen en cero**, y se sube al final. Así no hay golpes en el parlante ni en tus oídos." },
+      "s3": { "title": "Que la computadora te escuche", "text": "El afinador y el juego tutor escuchan por el micrófono. Probalo acá. El sonido se analiza en esta misma página: no se graba ni sale de acá." },
+      "s4": { "title": "Si no suena nada", "text": "Le pasa a todo el mundo, y casi siempre es una de estas.", "checks": { "a": "La perilla de volumen de la guitarra está abierta.", "b": "El cable está metido hasta el fondo en las dos puntas.", "c": "El equipo está prendido y su volumen no está en cero.", "d": "No hay nada enchufado en la salida de auriculares del equipo: eso apaga el parlante." } }
+    },
+    "quiz": {
+      "q1": { "ask": "La guitarra está muda. Tocá la primera perilla que revisarías en ella.", "yes": "Sí, el volumen. Es un clásico.", "no": "Es una de las perillas redondas del cuerpo: la que decide cuánta señal sale." },
+      "q2": { "ask": "¿Qué hacés antes de enchufar el cable?", "a": "Subo el equipo al máximo", "b": "Bajo el volumen del equipo a cero", "c": "Aflojo las cuerdas", "yes": "Eso. Después lo subís de a poco.", "no": "Pensá en el golpe que pega la ficha cuando entra." }
+    }
+  },
+  "tune-up": {
+    "steps": {
+      "s1": { "title": "Afinar es tensar o aflojar", "text": "Cada cuerda tiene una nota que le toca. Si la tensás, sube. Si la aflojás, baja. Llevá esta cuerda imaginaria hasta el centro y comparala de oído con el objetivo." },
+      "s2": { "title": "Ahora con tu guitarra", "text": "Apretá el botón del micrófono y dale **de a una cuerda**, dejándola sonar. De gruesa a fina son Mi, La, Re, Sol, Si, Mi. En los afinadores vas a ver las letras: E, A, D, G, B, E.", "tip": "¿Sin micrófono? Tocá cada cuerda de abajo para escuchar cómo tiene que sonar, y buscá la misma." },
+      "s3": { "title": "Para no cortar ninguna", "text": "Las cuerdas aguantan más de lo que parece, pero ayudan algunas costumbres.", "checks": { "a": "Antes de girar, sigo la cuerda con el dedo hasta su clavija.", "b": "Giro despacio, de a poquito, mientras la nota está sonando.", "c": "Si me paso, aflojo hasta quedar abajo y vuelvo a subir. Así aguanta mejor.", "d": "Cuando termino las seis, doy otra vuelta: las primeras se movieron." } }
+    },
+    "quiz": {
+      "q1": { "ask": "La aguja dice que la cuerda está baja. ¿Qué hacés?", "a": "La tenso", "b": "La aflojo", "c": "Le doy más fuerte", "yes": "Sí: más tensa, más aguda.", "no": "Acordate: tensa sube, floja baja." },
+      "q2": { "ask": "Tocá la cuerda La (A), al aire.", "yes": "Esa es: la cuerda 5.", "no": "Desde la más gruesa: Mi, La, Re, Sol, Si, Mi. Es la segunda." }
+    }
+  },
+  "open-strings": {
+    "steps": {
+      "s1": { "title": "Las seis, por su nombre", "text": "Cuando una cuerda suena sin que ningún dedo la pise, decimos que está **al aire**. Tocalas de abajo hacia arriba y decí sus nombres en voz alta: Mi, La, Re, Sol, Si, Mi. La primera y la última se llaman igual porque son la misma nota, una grave y otra aguda." },
+      "s2": { "title": "Pegarle a una sola", "text": "El secreto es un movimiento chiquito. La púa cruza **una** cuerda y frena antes de la siguiente.", "checks": { "a": "El antebrazo descansa en la guitarra y el movimiento sale de la muñeca.", "b": "Puedo darle cuatro veces a la cuerda 6 sin tocar la 5.", "c": "Puedo hacer lo mismo con la 3, que tiene vecinas de los dos lados." } }
+    },
+    "practice": "Cuatro púas lentas en cada cuerda, de la más gruesa a la más fina. Escuchala una vez y después tocá encima. Nadie te está tomando el tiempo: empezá al 60%.",
+    "quiz": {
+      "q1": { "ask": "Tocá la cuerda Re (D), al aire.", "yes": "Sí, la cuerda 4.", "no": "Contá desde la más gruesa: Mi, La, Re." },
+      "q2": { "ask": "Ahora la Si (B).", "yes": "Sí, la cuerda 2.", "no": "Está pegadita a la más fina." }
+    }
+  },
+  "read-a-tab": {
+    "steps": {
+      "s1": { "title": "Seis líneas y unos números", "text": "Una [[tab|tablatura]] es un dibujo del mástil. **Cada línea es una cuerda** y **cada número es un [[fret|traste]]**. Se lee de izquierda a derecha, como un texto. La línea de arriba es la cuerda más fina." },
+      "s2": { "title": "Lo que tiene alrededor", "text": "Debajo de las líneas, una flecha dice para dónde va la púa: **↓ abajo**, **↑ arriba**. Más abajo están los pulsos: 1, 2, 3, 4. Las rayas verticales separan los [[bar|compases]].\n\nSi hay dos números uno arriba del otro, suenan **juntos**.", "tip": "En este sitio, la línea larga después de un número muestra cuánto dejarlo sonar." }
+    },
+    "practice": "Solo cuerdas al aire, pero salteadas, así no te queda otra que leer. Mirá la tablatura, no la mano.",
+    "quiz": {
+      "q1": { "ask": "La tablatura muestra un 3 en la segunda línea desde abajo. Tocá ese lugar en el mástil.", "yes": "Exacto: cuerda 5, traste 3.", "no": "La línea de abajo es la cuerda 6, así que la segunda desde abajo es la 5. El número es el traste." },
+      "q2": { "ask": "¿Y un 0 en la línea de arriba?", "yes": "Sí: cuerda 1, al aire.", "no": "La línea de arriba es la cuerda más fina, y 0 quiere decir que nadie pisa." }
+    }
+  },
+  "count-and-rest": {
+    "steps": {
+      "s1": { "title": "El pulso", "text": "El [[beat|pulso]] es lo que hace tu pie cuando un tema te gusta. En el rock se cuenta casi siempre de a cuatro: **1, 2, 3, 4**, y vuelta a empezar. Cada grupo de cuatro es un [[bar|compás]]. Arrancá, contá en voz alta y cambiá el ritmo." },
+      "s2": { "title": "Dos notas por pulso", "text": "Si decís “y” entre los números, te salen las [[eighthNote|corcheas]]: 1 y 2 y 3 y 4 y. El pulso no se acelera. Lo que pasa es que entran más notas. Prendé y apagá cuadraditos para escribir el tuyo." },
+      "s3": { "title": "El silencio también se toca", "text": "Una cuerda suena hasta que algo la frena. Para hacer un [[rest|silencio]], tocala suavecito: con el costado de la mano de la púa o con los dedos de la otra. Sin pisar, solo rozando.", "checks": { "a": "Le doy a la cuerda 6 y la freno con la mano en el pulso siguiente.", "b": "Sigo contando durante el silencio, sin apurarme." } }
+    },
+    "practice": "Negras, silencios y tus primeras corcheas, todo en la cuerda 6. Prendé el metrónomo y contá.",
+    "quiz": {
+      "q1": { "ask": "¿Cuántos pulsos dura una blanca?", "a": "Uno", "b": "Dos", "c": "Cuatro", "yes": "Dos. La redonda dura cuatro y la negra uno.", "no": "Volvé a ponerla a sonar y fijate en qué números cae." },
+      "q2": { "ask": "En “1 y 2 y”, ¿dónde cae la “y”?", "a": "Justo en el pulso", "b": "En la mitad, entre dos pulsos", "c": "Donde quieras", "yes": "Eso, exactamente en el medio.", "no": "El pulso es el número. La “y” va entre uno y otro." }
+    }
+  },
+  "first-frets": {
+    "steps": {
+      "s1": { "title": "Dónde pisar", "text": "Ni arriba del [[fret|traste]] ni en el medio: **justo detrás**. En el lugar correcto hace falta poquísima fuerza. Mové el dedo y escuchá." },
+      "s2": { "title": "Quién pisa", "text": "Por ahora necesitás los dedos 1 y 3. El 1 se ocupa del traste 1, y el 3 del traste 3: un dedo para cada traste." },
+      "s3": { "title": "Tres notas en una cuerda", "text": "Tocá la cuerda 1 al aire, en el traste 1 y en el traste 3. En un ratito van a ser tu primera canción.", "checks": { "a": "Piso con la punta del dedo, no con la parte blandita.", "b": "La uña no molesta.", "c": "Fui aflojando hasta que trasteó, y ahí apreté un poquito más: esa es toda la fuerza que hace falta." } }
+    },
+    "practice": "Al aire, traste 1, traste 3, y vuelta. Si una nota trastea, pará, acercá el dedo al traste y seguí.",
+    "quiz": {
+      "q1": { "ask": "Tocá la cuerda 1, traste 3.", "yes": "Es Sol. Tiene un punto en el mástil que te ayuda a encontrarla.", "no": "La cuerda 1 es la línea de arriba. Después contá tres espacios desde la cejuela." },
+      "q2": { "ask": "¿Dónde iría el dedo 1 en la cuerda 1?", "yes": "Sí, traste 1: la nota Fa.", "no": "Un dedo por traste: dedo 1, traste 1." }
+    }
+  },
+  "ode-to-joy": {
+    "steps": {
+      "s1": { "title": "Cinco notas y ya tenés un tema", "text": "Beethoven la escribió hace doscientos años, y la vas a reconocer en tres segundos. Está entera en dos cuerdas: la 1 y la 2. Buscá las notas: cuerda 1 en 0, 1 y 3, y cuerda 2 en 1 y 3." },
+      "s2": { "title": "De a pedacitos", "text": "Nadie se aprende una canción entera de una. Así se hace de verdad, y sirve para cualquier tema.", "checks": { "a": "La escuché una vez entera sin tocar.", "b": "Toqué solo el compás 1, repitiéndolo, hasta que salió dos veces seguidas.", "c": "Sumé el compás 2, y después los uní.", "d": "Toqué la primera mitad al 50% sin frenar." } }
+    },
+    "practice": "Las dos mitades son casi iguales: cambia solo el final. Usá los botones de arriba para repetir una mitad, y subí la velocidad cuando te salga tres veces seguidas.",
+    "quiz": {
+      "q1": { "ask": "La canción empieza en la cuerda 1, al aire. Tocala.", "yes": "Ahí está.", "no": "Al aire es en el 0, al lado de la cejuela. La cuerda 1 es la de arriba." },
+      "q2": { "ask": "Tocá la última nota de la canción: cuerda 2, traste 1.", "yes": "Do, la nota que suena a final.", "no": "La cuerda 2 es la segunda línea desde arriba." }
+    }
+  },
+  "alternate-picking": {
+    "steps": {
+      "s1": { "title": "Aprovechá la vuelta", "text": "Hasta ahora le diste solo hacia abajo, y la mano volvía por el aire sin hacer nada. Con [[alternatePicking|púa alternada]] también toca a la vuelta: el doble de notas con el mismo movimiento." },
+      "s2": { "title": "Chiquito y parejo", "text": "La púa hacia arriba suele salir más floja. Es cuestión de días.", "checks": { "a": "La púa pasa la cuerda por unos pocos milímetros.", "b": "Abajo cae siempre en el número, y arriba siempre en la “y”.", "c": "Con los ojos cerrados, no distingo cuáles van para abajo y cuáles para arriba." } }
+    },
+    "practice": "Dos compases en la cuerda 6 y dos en la 5. Prendé el metrónomo. Si se te embarra, bajá la velocidad: lento y parejo le gana a rápido y sucio.",
+    "quiz": {
+      "q1": { "ask": "En corcheas, ¿para dónde va la púa en la “y”?", "a": "Abajo", "b": "Arriba", "c": "Depende de la cuerda", "yes": "Sí. Los números abajo, las “y” arriba.", "no": "En el número la mano ya bajó. Tiene que volver." },
+      "q2": { "ask": "Al 80% se te traba. ¿Qué hacés?", "a": "Le doy para adelante hasta que salga", "b": "Vuelvo al 60% y subo de a poco", "c": "Le pego más fuerte", "yes": "Así se hace la velocidad: repitiendo bien.", "no": "Si lo repetís mal, las manos aprenden a tocarlo mal." }
+    }
+  },
+  "spider": {
+    "steps": {
+      "s1": { "title": "Un dedo por traste", "text": "La arañita es el calentamiento más conocido que hay. La mano va al traste 5, donde los espacios son más chicos, y cada dedo cuida el suyo: **1 en el 5, 2 en el 6, 3 en el 7, 4 en el 8**. Tocá los cuatro en una cuerda." },
+      "s2": { "title": "El truco es lo que no se mueve", "text": "Cuando baja el dedo 2, el 1 **se queda**. Y cuando los levantás para cambiar de cuerda, que queden cerca.", "checks": { "a": "Cuando piso con el dedo siguiente, los anteriores siguen abajo.", "b": "Los dedos no se van a más de dos centímetros del mástil.", "c": "El pulgar está flojo detrás del mástil.", "d": "Dos minutos, no más. Después descanso la mano." } }
+    },
+    "practice": "Cuatro cuerdas, cuatro dedos, abajo y arriba con la púa. Es un ejercicio, no una carrera: el 60% está muy bien para la primera semana.",
+    "quiz": {
+      "q1": { "ask": "La mano está en el traste 5. ¿Dónde va el dedo 3 en la cuerda 6?", "yes": "Traste 7. Un dedo, un traste.", "no": "El dedo 1 está en el 5, el 2 en el 6…" },
+      "q2": { "ask": "¿Y el dedo 4 en la cuerda 5?", "yes": "Traste 8. Pobre meñique, hace lo que puede.", "no": "Los mismos trastes que antes, una cuerda más arriba en el dibujo." }
+    }
+  },
+  "open-power-chords": {
+    "steps": {
+      "s1": { "title": "Dos cuerdas, un dedo, un montón de rock", "text": "Una [[powerChord|quinta (power chord)]] son dos notas que se llevan tan bien que ni la distorsión las arruina. Se escribe con un **5**: E5, A5, D5, o sea Mi, La y Re. Con una cuerda al aire, alcanza con un dedo." },
+      "s2": { "title": "Y todo lo demás, callado", "text": "Con [[distortion|distorsión]], cualquier cuerda que rozás se hace notar. Dejá que el dedo que pisa se acueste un poco y toque las cuerdas más finas, así quedan mudas.", "checks": { "a": "Le doy a dos cuerdas, no a tres.", "b": "El índice pisa la cuerda 5 y roza la 4 sin apretarla.", "c": "Puse la distorsión y se escucha solo el acorde." } }
+    },
+    "practice": "Dos golpes por compás. Poné el sonido con distorsión: el mismo dedo se va moviendo de a una cuerda.",
+    "quiz": {
+      "q1": { "ask": "Para E5 tocás la cuerda 6 al aire. ¿Dónde va el dedo en la cuerda 5?", "yes": "Traste 2. Eso es E5.", "no": "En estos tres acordes es siempre el traste 2." },
+      "q2": { "ask": "En A5, la que va al aire es la cuerda 5. Tocá donde va el dedo.", "yes": "Cuerda 4, traste 2: la misma forma, una cuerda más allá.", "no": "Una cuerda más fina que la que va al aire, en el mismo traste de antes." }
+    }
+  },
+  "movable-power-chords": {
+    "steps": {
+      "s1": { "title": "Dónde está cada nota", "text": "Antes de mover el acorde hay que saber adónde lo llevás. Subí por la cuerda 6 de a un traste. Te alcanza con acordarte de estas: **el 3 es Sol (G), el 5 es La (A)**. En la cuerda 5, **el 3 es Do (C)**." },
+      "s2": { "title": "Una forma que viaja", "text": "Dedo 1 y dedo 3, siempre a la misma distancia. Si deslizás toda la mano, el acorde cambia de nombre y la forma no. Así están hechos la mitad de los riffs que conocés." },
+      "s3": { "title": "Moverla sin desarmarla", "text": "Aflojá la presión, deslizá y volvé a apretar. No levantes los dedos de las cuerdas.", "checks": { "a": "Fui de G5 a A5 sin perder la forma.", "b": "La punta del índice toca la cuerda de al lado y la deja muda.", "c": "Miré adonde iba, no donde estaba." } }
+    },
+    "practice": "E5, G5, A5, C5. Cuatro acordes y una sola forma. El salto a C5 cambia de cuerda: practicalo repitiendo los compases 3 y 4.",
+    "quiz": {
+      "q1": { "ask": "Querés A5 en la cuerda 6. ¿Dónde va el índice?", "yes": "Traste 5, donde hay un punto.", "no": "En la cuerda 6, el 3 es Sol, el 5 es…" },
+      "q2": { "ask": "¿Y para C5 en la cuerda 5?", "yes": "Cuerda 5, traste 3.", "no": "En la cuerda 5, el Do está en el primer punto del mástil." }
+    }
+  },
+  "palm-mute": {
+    "steps": {
+      "s1": { "title": "Buscá el lugar exacto", "text": "**Palm mute** quiere decir apagar con el canto de la mano, ese costado con el que darías un golpe de karate. Se apoya en las cuerdas **justo donde salen del [[bridge|puente]]**. Un centímetro de más y no suena nada. Mové la mano y escuchá." },
+      "s2": { "title": "Con el pulso", "text": "Sobre esto se construye el rock: corcheas apagadas, todas hacia abajo. En las tablaturas se escribe **P.M.**", "checks": { "a": "Todavía distingo qué nota es: es corta, pero suena.", "b": "Levanto la palma y la cuerda se abre. La bajo y se cierra.", "c": "La mano descansa. No aprieta." } }
+    },
+    "practice": "Un compás abierto, uno cerrado. La diferencia se tiene que notar hasta desde la otra pieza.",
+    "quiz": {
+      "q1": { "ask": "Escuchá. ¿Está abierta o apagada?", "a": "Abierta", "b": "Con palm mute", "yes": "Sí: corta y gorda, pero con nota.", "no": "Escuchala otra vez: ¿se queda sonando o frena enseguida?" },
+      "q2": { "ask": "Se escucha un golpecito y nada de nota. ¿Qué hacés?", "a": "Corro la mano hacia el puente", "b": "Aprieto más con la palma", "c": "Subo el equipo", "yes": "Eso: unos milímetros cambian todo.", "no": "La palma está ahogando la cuerda. Tiene que estar más cerca de donde la cuerda termina." }
+    }
+  },
+  "first-rock-riff": {
+    "steps": {
+      "s1": { "title": "Primero el ritmo", "text": "Un **riff** es una frase corta que se repite y que no te podés sacar de la cabeza. Este tiene seis golpes por compás. Aprendelo con una sola nota apagada antes de sumar los acordes." },
+      "s2": { "title": "Después los acordes", "text": "Tres notas apagadas, G5, una nota apagada, A5. Entre acorde y acorde, volvés a la cuerda 6 al aire. Buscá los dos acordes en el mástil." },
+      "s3": { "title": "Y ahora todo junto", "text": "Lo difícil no son los acordes: es abrir y cerrar la palma a tiempo.", "checks": { "a": "Las notas apagadas bien cerradas y los acordes bien abiertos.", "b": "Repetí el compás 1 al 50% hasta que dejé de pensar.", "c": "Uní los compases 1 y 2.", "d": "Marqué el pulso con el pie todo el tiempo." } }
+    },
+    "practice": "Es original, escrito para este curso. Ponele distorsión. Acá empieza a sonar como te lo imaginabas.",
+    "quiz": {
+      "q1": { "ask": "El primer acorde del riff es G5. Tocá donde va el índice.", "yes": "Cuerda 6, traste 3.", "no": "En la cuerda 6, el Sol está en el primer punto." },
+      "q2": { "ask": "El segundo es A5. Tocalo.", "yes": "Cuerda 6, traste 5. Dos trastes más allá.", "no": "La misma cuerda, el punto siguiente." }
+    }
+  },
+  "e-minor": {
+    "steps": {
+      "s1": { "title": "Dos dedos, seis cuerdas", "text": "Un [[chord|acorde]] son varias notas a la vez. **Em**, que se lee “Mi menor”, es el más amable: dos dedos juntos y el resto [[openString|al aire]]. Rasguealo, y después probalo con un dedo mal puesto, para saber cómo suena eso." },
+      "s2": { "title": "De a una cuerda", "text": "Un acorde se arregla siempre igual: sostenés la forma y vas dándole a las cuerdas de a una.", "checks": { "a": "Los dedos están parados sobre la punta, curvos, sin tocar la cuerda 3.", "b": "Suenan las seis cuerdas, una por una.", "c": "Saqué la mano, la sacudí y armé el acorde de nuevo. Cinco veces." } }
+    },
+    "practice": "Un rasguido lento por compás, y después dos. Dejá caer la púa por las seis cuerdas, sin apuro.",
+    "quiz": {
+      "q1": { "ask": "¿Dónde va el dedo 2 en Em?", "yes": "Cuerda 5, traste 2.", "no": "Los dos dedos están en el traste 2. Este va en la cuerda más gruesa." },
+      "q2": { "ask": "¿Y el dedo 3?", "yes": "Cuerda 4, traste 2, pegadito.", "no": "El mismo traste, la cuerda de al lado." }
+    }
+  },
+  "four-chords": {
+    "steps": {
+      "s1": { "title": "Los cuatro famosos", "text": "Em, G, D y C, o sea Mi menor, Sol, Re y Do, están en cientos de canciones, en este orden y en otros. Miralos de a uno. La **×** marca las cuerdas que no se tocan." },
+      "s2": { "title": "El ejercicio es el cambio", "text": "Una cosa es saber un acorde y otra es llegar a tiempo. Practicalos de a pares: Em con G, G con D, D con C. Durante un minuto, contá cuántos cambios limpios hacés.", "tip": "Anotá el número. Mañana va a ser más alto, y eso se siente muy bien." },
+      "s3": { "title": "La mano que rasguea no espera", "text": "Si el acorde no está listo, rasgueá igual. El ritmo importa más que el acorde perfecto.", "checks": { "a": "La mano del rasguido siguió aunque la otra llegara tarde.", "b": "Hice diez cambios de Em a G en un minuto.", "c": "En D arranco el rasguido en la cuerda 4." } }
+    },
+    "practice": "Dos rasguidos por compás. Si no llegás, levantá los dedos un poquito antes de que termine el compás: ese hueco no lo escucha nadie.",
+    "quiz": {
+      "q1": { "ask": "En C, el dedo 3 va en la cuerda 5. ¿En qué traste?", "yes": "Traste 3. Esa nota es Do, y le da nombre al acorde.", "no": "¿Te acordás de la quinta C5? El mismo lugar." },
+      "q2": { "ask": "Tocá la cuerda donde arranca el rasguido en D.", "yes": "La cuerda 4, al aire: la nota Re.", "no": "Las dos más gruesas tienen una ×. Es la siguiente." }
+    }
+  },
+  "minor-pentatonic": {
+    "steps": {
+      "s1": { "title": "Doce notas en una caja", "text": "Una **escala** es un grupo de notas que suenan bien juntas. La **pentatónica menor** tiene cinco, y casi todos los solos de rock viven ahí. En el mástil arman una forma: dos notas por cuerda." },
+      "s2": { "title": "Los dedos ya saben", "text": "La mano se queda en el traste 5, como en la arañita. El dedo 1 agarra todo lo del 5, el 3 lo del 7 y el 4 lo del 8.", "checks": { "a": "Subí y bajé sin mover la mano por el mástil.", "b": "Mantuve abajo, arriba, abajo, arriba, incluso al cambiar de cuerda.", "c": "Dije “casa” en voz alta cada vez que pasé por un La." } }
+    },
+    "practice": "Subir y bajar. Cuando la sepas de memoria, cerrá los ojos y cambiá el orden: eso es improvisar.",
+    "quiz": {
+      "q1": { "ask": "Tocá la nota de casa, La (A), en la cuerda 6.", "yes": "Traste 5. Toda la caja empieza ahí.", "no": "Es el mismo La que en A5." },
+      "q2": { "ask": "Tocá la otra nota de la caja en la cuerda 6.", "yes": "Traste 8, con el dedo 4.", "no": "Va con el dedo 4, y el dedo 1 está en el traste 5." }
+    }
+  },
+  "starter-lick": {
+    "steps": {
+      "s1": { "title": "Que la nota hable", "text": "Dos guitarristas tocan las mismas notas y solo uno te pone la piel de gallina. La diferencia está en estos trucos. El lick usa tres: [[hammerOn|hammer-on]], [[pullOff|pull-off]] y vibrato." },
+      "s2": { "title": "Una pregunta y una respuesta", "text": "Un **lick** es una frase cortita. Esta pregunta, deja la nota colgada, y responde en la nota de casa.", "checks": { "a": "En el hammer-on, la segunda nota suena casi tan fuerte como la primera.", "b": "En el pull-off tiro con el dedo hacia abajo, no lo levanto nomás.", "c": "Sostengo la última nota y la hago temblar." } }
+    },
+    "practice": "Repetí la pregunta sola y después la respuesta. Después tocalas juntas y dejá aire en el medio.",
+    "quiz": {
+      "q1": { "ask": "En un hammer-on, ¿cuántas veces usás la púa?", "a": "Una, en la primera nota", "b": "Dos", "c": "Ninguna", "yes": "Eso. La segunda la hace el dedo al caer.", "no": "Ahí está la gracia: la segunda nota la hace la otra mano." },
+      "q2": { "ask": "La frase termina en la cuerda 4, traste 7. Tocala.", "yes": "Es un La: casa. Por eso suena a final.", "no": "La cuerda 4 es la tercera desde abajo." }
+    }
+  },
+  "metal-gallop": {
+    "steps": {
+      "s1": { "title": "TUM ta-ta", "text": "Una larga y dos cortas en cada pulso. Arrancá y decilo en voz alta antes de tocar: **TUM ta-ta, TUM ta-ta**. Comparala con las corcheas comunes." },
+      "s2": { "title": "Suelto, o no sale", "text": "La púa va abajo, abajo-arriba. Si el antebrazo se te pone duro como una piedra, estás yendo muy rápido.", "checks": { "a": "La larga es de verdad más larga que las cortas.", "b": "La palma se queda en el puente todo el tiempo.", "c": "Cuando el brazo se endureció, paré y lo sacudí." } }
+    },
+    "practice": "Cuatro compases en la cuerda 6, todo apagado. El 60% ya es una buena cabalgata. El 100% es para más adelante.",
+    "quiz": {
+      "q1": { "ask": "¿Cuántas notas hay en cada pulso de la cabalgata?", "a": "Dos", "b": "Tres", "c": "Cuatro", "yes": "Tres: TUM ta-ta.", "no": "Decilo en voz alta: TUM ta-ta." },
+      "q2": { "ask": "¿Para dónde va la última nota de cada grupo?", "a": "Abajo", "b": "Arriba", "c": "Da lo mismo", "yes": "Arriba. Así la mano queda lista para el próximo TUM.", "no": "Abajo, abajo… ¿y después?" }
+    }
+  },
+  "first-stage-song": {
+    "steps": {
+      "s1": { "title": "Ya sabés todo", "text": "En este tema no hay nada nuevo. **Riff**, de la lección 15. **Acordes**, de la 17. **Cabalgata**, de la 20. **Solo**, con la escala de la 18. Y un E5 final, para irte del escenario con estilo." },
+      "s2": { "title": "Ensayá como una banda", "text": "Primero cada parte sola, y después las uniones, que es donde siempre se cae.", "checks": { "a": "Cada parte me sale sola al 60%.", "b": "Repetí el compás de antes y el de después de cada cambio.", "c": "La toqué entera sin frenar, con errores y todo.", "d": "La toqué para alguien." } }
+    },
+    "practice": "48 segundos, 16 compases. Si te equivocás, seguí: en el escenario nadie aprieta retroceder.",
+    "quiz": {
+      "q1": { "ask": "El riff se abre en G5. Tocá donde va el índice.", "yes": "Ni lo tuviste que pensar.", "no": "Cuerda 6, primer punto." },
+      "q2": { "ask": "El solo empieza en la cuerda 3, traste 5. Tocala.", "yes": "Ahí está. Ahora, a tocarla de verdad.", "no": "La cuerda 3 es la tercera línea desde arriba." }
+    }
+  }
+}

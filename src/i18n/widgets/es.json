@@ -1,0 +1,181 @@
+{
+  "tap": {
+    "label": "Mástil para tocar", "start": "Tocá cualquier cuerda para escucharla.", "open": "Cuerda {n} al aire: nadie la está pisando.", "fretted": "Cuerda {n}, pisada en el traste {fret}.",
+    "thickest": "Es la más gruesa y la más grave.", "thinnest": "Es la más fina y la más aguda."
+  },
+  "decoder": {
+    "label": "Decodificador de tablatura", "tab": "Tablatura con ocho notas", "start": "Tocá un número de las seis líneas y mirá dónde vive en el mástil.",
+    "read": "Línea {line} desde arriba, número {fret}.", "readLeft": "Línea {line} desde arriba, número {fret}. En tu mástil zurdo está espejado, pero la tablatura se lee igual.",
+    "zero": "Cero quiere decir al aire: le das a la cuerda {n} sin pisar nada.", "press": "Pisás la cuerda {n} en el traste {fret} y después le das con la púa."
+  },
+  "press": {
+    "label": "Dónde pisar", "slider": "Mové la yema entre los dos trastes", "far": "Lejos del traste", "near": "Encima del traste", "play": "Darle a la cuerda",
+    "buzz": { "title": "Trastea", "text": "El dedo está muy atrás. La cuerda vibra contra el metal en vez de apoyarse en él." },
+    "hard": { "title": "Suena, pero te cuesta", "text": "En el medio hay que hacer mucha fuerza, y la nota igual se muere rápido. Acercate más al traste." },
+    "clean": { "title": "Limpia", "text": "Justo detrás del traste, casi tocándolo. Acá alcanza con apretar poco." },
+    "over": { "title": "Tapada", "text": "La yema quedó arriba del metal y ahoga la cuerda. Volvé un pelito para atrás." }
+  },
+  "notes": {
+    "label": "Las notas de una cuerda", "string": "Elegí una cuerda", "on": "Cuerda {n}: {name}", "fret": "Traste {fret}",
+    "zero": "La cuerda al aire. Avanzá de a un traste: cada uno es un semitono, el salto más chico de nuestra música.",
+    "sharp": "Un traste más que {a}. El ♯ se lee “sostenido”: un semitono más agudo.",
+    "twin": "{a} y {b} son vecinas: no hay sostenido en el medio. Pasa solo dos veces, entre Mi y Fa, y entre Si y Do.",
+    "step": "Una nota con nombre propio. Entre casi todas estas hay un traste con un sostenido.",
+    "twelve": "Traste 12: la misma nota que al aire, pero más aguda. De acá en adelante todo se repite. Por eso el mástil tiene dos puntos ahí."
+  },
+  "power": {
+    "label": "Quinta que se mueve", "goto": "Ir a un acorde", "slide": "Deslizá la forma por el mástil",
+    "recipe": "El acorde se llama como la nota que pisa el índice: {root}, en la cuerda {n}, traste {fret}. La otra nota está siempre una cuerda más fina y dos trastes más allá.",
+    "open": "En el traste 0 la cuerda al aire hace el trabajo del índice, así que alcanza con un dedo."
+  },
+  "palm": {
+    "label": "Dónde se apoya la palma", "slider": "Deslizá la mano desde el puente hacia el mástil", "play": "Dale cuatro veces",
+    "open": { "title": "Abierto", "text": "La mano está detrás del puente y no toca las cuerdas. Suenan libres." },
+    "mute": { "title": "Palm mute", "text": "El canto de la mano apoya justo donde las cuerdas salen del puente. La nota se sigue escuchando, corta y gorda." },
+    "dead": { "title": "Te pasaste", "text": "La palma quedó encima de las cuerdas y mata la nota. Queda un golpecito. Volvé hacia el puente." }
+  },
+  "chords": {
+    "label": "Acorde para tocar", "pick": "Elegí un acorde", "strum": "Rasguear", "slow": "De a una cuerda", "lazy": "Con un dedo mal puesto",
+    "all": "Suenan las seis cuerdas. Los números son tus dedos y los ceros son cuerdas al aire.",
+    "power": "Suenan solo dos cuerdas. La × marca las que tienen que quedar calladas.",
+    "skip": "La × marca las cuerdas que no se tocan: {list}. Arrancá el rasguido en la siguiente.",
+    "dead": "La cuerda {n} está muerta: un dedo vecino la está rozando. Es el problema más común al empezar, y se arregla parando los dedos sobre la punta."
+  },
+  "scale": {
+    "label": "Caja de escala que se mueve", "slide": "Mové la caja entera", "play": "Tocarla subiendo", "name": "Pentatónica menor de {note}",
+    "here": "Esta es la caja que vas a tocar. Las notas marcadas con letra son la nota de casa: terminá una frase ahí y suena a final.",
+    "moved": "La misma forma, los mismos dedos, otra nota de casa. La aprendés una vez y la tenés en todas las tonalidades."
+  },
+  "moves": {
+    "pick": "Elegí un truco",
+    "picked": { "name": "Dos púas", "text": "Para comparar: las dos notas van con la púa." },
+    "hammerOn": { "name": "Hammer-on", "text": "Le das a la primera nota y dejás caer otro dedo en la cuerda, como un martillito. La segunda suena sin púa. También se llama ligado ascendente." },
+    "pullOff": { "name": "Pull-off", "text": "Al revés: los dos dedos ya están puestos, le das, y sacás el más agudo con un tironcito. La nota de abajo suena sola. También se llama ligado descendente." },
+    "slide": { "name": "Slide", "text": "Le das a la nota y movés el dedo a otro traste sin soltar la cuerda." },
+    "bend": { "name": "Bend", "text": "Le das y empujás la cuerda de costado hasta que la nota sube. Acá sube lo que valen dos trastes." },
+    "vibrato": { "name": "Vibrato", "text": "Bends chiquitos y parejos que van y vienen, para que una nota larga parezca cantar." }
+  },
+  "beat": {
+    "label": "Un compás que se repite", "pick": "Elegí un ritmo", "and": "y", "cell": "Pulso {count}", "speed": "Velocidad: {bpm} pulsos por minuto", "play": "Arrancar", "stop": "Parar",
+    "own": "Tu propio ritmo", "ownText": "Este lo escribiste vos. Decí los números en voz alta mientras suena.",
+    "whole": { "name": "Redonda", "text": "Una nota que dura cuatro pulsos. Le das una vez y esperás." },
+    "half": { "name": "Blancas", "text": "Dos pulsos cada una: en el 1 y en el 3." },
+    "quarter": { "name": "Negras", "text": "Una por pulso: 1, 2, 3, 4. Es la que marcás con el pie." },
+    "eighth": { "name": "Corcheas", "text": "Dos por pulso: 1 y 2 y 3 y 4 y. Abajo en los números, arriba en las “y”." },
+    "rock": { "name": "Con huecos", "text": "Los silencios importan tanto como las notas. Seguí contando mientras pasan." },
+    "gallop": { "name": "Cabalgata", "text": "Una larga y dos cortas en cada pulso: TUM ta-ta, TUM ta-ta, como un caballo." }
+  },
+  "anatomy": {
+    "label": "Partes de la guitarra", "parts": "Elegí una parte", "start": "Tocá una parte de la guitarra", "startHelp": "Esta es una {guitar}. Tocá el dibujo o un nombre. Si la tuya es otra, elegila más arriba.",
+    "headstock": { "name": "Clavijero", "what": "La punta del mástil, donde se enrollan las cuerdas.", "sound": "No cambia el sonido. Cuando alguien dice “afiná la guitarra”, la mano va acá." },
+    "tuners": { "name": "Clavijas", "what": "Seis llavecitas, una por cuerda. Al girarlas, la cuerda se tensa o se afloja.", "sound": "Más tensa suena más aguda, más floja suena más grave." },
+    "nut": { "name": "Cejuela", "what": "La barrita blanca con seis ranuras, entre el clavijero y el mástil.", "sound": "Ahí empieza una cuerda al aire. En las tablaturas es el traste 0." },
+    "neck": { "name": "Mástil y diapasón", "what": "La parte larga que agarrás. La cara de adelante, donde pisás, es el diapasón.", "sound": "Cuanto más cerca del cuerpo pisás, más aguda es la nota." },
+    "frets": { "name": "Trastes", "what": "Las barritas de metal que cruzan el mástil. Los espacios se numeran desde la cejuela: 1, 2, 3… Las marcas en el 3, 5, 7, 9 y 12 están para que no te pierdas.", "sound": "Cada traste sube la nota un semitono, el salto más chico de nuestra música." },
+    "strings": { "name": "Cuerdas", "what": "Seis, de gruesa a fina. Se cuentan desde la más fina, la 1, hasta la más gruesa, la 6.", "sound": "Gruesa es grave, fina es aguda. De la 6 a la 1 son Mi, La, Re, Sol, Si, Mi." },
+    "body": { "name": "Cuerpo", "what": "El pedazo grande de madera. Sostiene todo y se apoya en tu pierna.", "sound": "El cuerpo de una eléctrica es macizo, así que sin equipo suena bajito. El trabajo lo hacen los micrófonos." },
+    "pickups": { "name": "Micrófonos", "what": "Imanes que sienten cómo se mueve la cuerda y lo convierten en electricidad. Los anchos, dobles, se llaman humbuckers; los angostos, simples o single-coil.", "sound": "El que está cerca del mástil suena redondo y cálido. El que está cerca del puente suena brillante y filoso." },
+    "selector": { "name": "Llave selectora", "what": "La palanquita que elige qué micrófono está prendido.", "sound": "Hacia el mástil, cálido. Hacia el puente, filoso: es la más usada para ritmo de rock. En el medio, mezclas." },
+    "volume": { "name": "Volumen", "what": "Cuánta señal sale hacia el equipo.", "sound": "En cero no suena nada. Si tu guitarra está muda, mirá primero acá." },
+    "tone": { "name": "Tono", "what": "Le saca brillo a medida que lo bajás.", "sound": "Abierto, muerde. Cerrado, suena oscuro, como abajo de una frazada. Empezá con el tono abierto." },
+    "bridge": { "name": "Puente", "what": "La pieza de metal en el cuerpo donde terminan las cuerdas.", "sound": "Si apoyás acá el canto de la mano, las cuerdas se apagan. Es el sonido del metal, y tiene su propia lección." },
+    "jack": { "name": "Entrada del cable", "what": "El agujero donde va el cable. También le dicen jack.", "sound": "Empujá la ficha hasta que haga clic. Siempre con el volumen del equipo en cero, o pega un golpe." },
+    "demos": { "neckPickup": "Micrófono del mástil", "bridgePickup": "Micrófono del puente", "toneOpen": "Tono abierto", "toneClosed": "Tono cerrado", "volumeLow": "Bajito", "volumeFull": "Fuerte", "fretUp": "Subir unos trastes", "pegUp": "Tensar una cuerda", "openString": "De la 6 a la 1" }
+  },
+  "guitars": {
+    "pick": "Elegí tu guitarra", "since": "Se fabrica desde {year}.", "starter": "Una primera guitarra, de la línea económica de Ibanez.", "good": "Es buena para:", "watch": "Tené en cuenta:", "heard": "Dónde la escuchaste:",
+    "hear": "Escuchar la diferencia", "source": "De dónde salen estos datos", "note": "Los dibujos son nuestros y están simplificados. El sonido lo genera esta página: muestra la diferencia entre micrófonos anchos y angostos, no es una grabación de cada guitarra. Los nombres de los modelos son de sus fabricantes.",
+    "facts": { "pickups": "Micrófonos", "humbuckers": "{n} humbuckers (anchos)", "singles": "{n} simples (angostos)", "scale": "Largo de cuerda", "inches": "{cm} cm ({inches}″)", "frets": "Trastes", "bridge": "Puente", "fixed": "Fijo", "tremolo": "Con palanca" },
+    "grg131dx": {
+      "about": "Toda negra, con dientes de tiburón rojos en el mástil. Tiene la forma que llaman “superstrato”: cortes profundos para que la mano llegue hasta los últimos trastes.",
+      "good": "rock y metal. Tiene dos micrófonos anchos que no hacen ruido con distorsión, y un puente fijo que simplifica la afinación, un regalo para quien empieza.",
+      "watch": "tiene 24 trastes y una llave de cinco posiciones, y por ahora no necesitás casi nada de eso. Poné la llave toda hacia el puente y olvidate por unas semanas.",
+      "heard": "las guitarras de esta familia están por todos lados en el rock y el metal modernos."
+    },
+    "stratocaster": {
+      "about": "La famosa “strato”: la forma que dibuja casi todo el mundo cuando dibuja una guitarra eléctrica. Tres micrófonos angostos y un cuerpo con curvas que se acomoda al tuyo.",
+      "good": "sonidos claros y cristalinos: funk, blues, pop y rock clásico.",
+      "watch": "los micrófonos angostos zumban un poco con mucha distorsión, y un puente con palanca pide más paciencia para afinar.",
+      "heard": "Jimi Hendrix, David Gilmour con Pink Floyd y Mark Knopfler."
+    },
+    "les-paul": {
+      "about": "Un cuerpo grueso de caoba con tapa tallada de arce y un solo corte al pie del mástil.",
+      "good": "riffs gordos y notas que duran. Es el sonido grande del rock clásico.",
+      "watch": "suele ser pesada, así que usá una correa ancha. Y como tiene un solo corte, cuesta más llegar a los últimos trastes.",
+      "heard": "Jimmy Page con Led Zeppelin y Slash con Guns N' Roses."
+    },
+    "telecaster": {
+      "about": "Una tabla con dos micrófonos, y a mucha honra. Fue de las primeras eléctricas macizas que se vendieron en cantidad, y casi no cambió desde entonces.",
+      "good": "un sonido brillante que corta: country, soul, punk y ritmo de rock. Es simple y aguantadora.",
+      "watch": "la espalda es plana, sin curvas para las costillas, y sus micrófonos angostos también zumban con mucha distorsión.",
+      "heard": "Muddy Waters, Steve Cropper en un montón de discos de soul y James Burton."
+    },
+    "sg": {
+      "about": "Dos cuernitos y un cuerpo finito. Salió en 1961 como la nueva Les Paul y terminó teniendo nombre propio.",
+      "good": "hard rock. Los micrófonos anchos de una Les Paul en un cuerpo más fino, con acceso cómodo a los trastes agudos.",
+      "watch": "como el cuerpo es liviano, en muchas el mástil tiende a caerse cuando lo soltás. Ayuda una correa que no resbale.",
+      "heard": "Angus Young con AC/DC y Tony Iommi con Black Sabbath, el inventor de medio heavy metal."
+    },
+    "flying-v": {
+      "about": "Una letra V con cuerdas. En 1958 pareció tan rara que de la primera tanda se hicieron menos de cien. Después la adoptaron el hard rock y el metal.",
+      "good": "que te miren, y para sonidos gordos de rock. Los trastes agudos quedan totalmente libres.",
+      "watch": "en una silla es incómoda: calzá la V en la pierna derecha o tocá de pie. Como primera guitarra no es la más fácil.",
+      "heard": "Albert King, uno de los grandes del blues, tocó una desde el principio."
+    }
+  },
+  "mic": { "start": "Escuchar mi guitarra", "asking": "Esperando el permiso…", "stop": "Dejar de escuchar", "denied": "El navegador no nos dio el micrófono. Permitilo con el ícono que está al lado de la dirección y probá otra vez.", "missing": "No encontramos ningún micrófono en este dispositivo." },
+  "tuner": {
+    "label": "Afinador", "good": "Afinada", "low": "Está baja: tensá un poquito", "high": "Está alta: aflojá un poquito", "string": "Cuerda {n}", "auto": "Que detecte la cuerda sola", "tones": "O afiná de oído: tocá una cuerda para escuchar cómo tiene que sonar."
+  },
+  "peg": { "label": "Clavija de práctica", "loosen": "Aflojar", "tighten": "Tensar", "yours": "Tu cuerda", "goal": "El objetivo" },
+  "check": {
+    "label": "Prueba de sonido", "idle": "Prendé el micrófono, acercá la computadora al equipo y dale a una cuerda.",
+    "silent": "Silencio. Dale a una cuerda. Si no se mueve nada, revisá los volúmenes de la guitarra y del equipo.", "faint": "Escucho algo, pero muy bajito. Subí un poco o acercate.",
+    "good": "Buen nivel. Te escucho bien.", "loud": "Demasiado fuerte: entra distorsionado. Bajá un poco.", "last": "La última nota que reconocí: {note}"
+  },
+  "posture": {
+    "label": "Sentarse con la guitarra",
+    "back": { "name": "Espalda", "text": "Derecha pero no dura. Traé la guitarra hacia vos, no vayas vos hacia la guitarra. Si te doblás para mirar las cuerdas, en veinte minutos la espalda te pasa la factura." },
+    "thigh": { "name": "Pierna", "text": "La curva del cuerpo se apoya en la pierna del lado de la púa. Usá una silla sin apoyabrazos." },
+    "neck": { "name": "Ángulo del mástil", "text": "Apenas hacia arriba, nunca cayéndose hacia el piso. Así la muñeca queda libre." },
+    "shoulder": { "name": "Hombros", "text": "Sueltos y a la misma altura. Si tenés uno pegado a la oreja, soltá el aire y dejalo caer." },
+    "wrist": { "name": "Muñeca", "text": "Casi derecha. El pulgar descansa detrás del mástil y no aprieta: la guitarra la sostienen la pierna y el otro brazo, no esta mano." },
+    "arm": { "name": "Brazo de la púa", "text": "El antebrazo descansa en el borde del cuerpo, y la mano cae sola sobre las cuerdas, entre los micrófonos." }
+  },
+  "grip": {
+    "label": "Cómo agarrar la púa", "steps": "Pasos", "step": "Paso {n}", "one": "Curvá el índice como si apretaras un gatillo, con la mano floja.",
+    "two": "Apoyá la púa en el costado de la última falange, con la punta mirando a las cuerdas.", "three": "Cerrá con el pulgar encima, plano. Lo justo para que no se caiga: si el pulgar se pone blanco, es demasiado.",
+    "tip": "Cuánta punta asoma", "little": "Muy poca: los dedos van a rozar las cuerdas.", "right": "Eso es: unos pocos milímetros.", "much": "Demasiada: se dobla, se engancha y sale volando."
+  },
+  "fingers": {
+    "label": "Los números de los dedos", "f1": "índice", "f2": "mayor", "f3": "anular", "f4": "meñique",
+    "about1": "La mejor guía. Casi siempre marca dónde está la mano.", "about2": "El de al lado. Fuerte y obediente desde el primer día.", "about3": "Tarda un poco en despertarse. En el rock trabaja un montón.", "about4": "El más débil al principio. No lo escondas: en un mes te va a sorprender."
+  },
+  "signal": {
+    "label": "El camino del sonido", "pick": "Escuchá las mismas cuerdas de tres maneras", "string": "Cuerda", "pickup": "Micrófono", "cable": "Cable", "amp": "Equipo", "ear": "Tu oído",
+    "modes": {
+      "unplugged": { "name": "Sin enchufar", "text": "Solo la cuerda pelada. Alcanza para practicar de noche, pero no es el sonido que tenés en la cabeza." },
+      "clean": { "name": "Equipo limpio", "text": "El micrófono convierte el movimiento en electricidad, el cable la lleva y el equipo la hace sonar fuerte." },
+      "drive": { "name": "Equipo con distorsión", "text": "Se le exige al equipo hasta que el sonido se rompe. Queda más gordo y dura más, y también amplifica cada error." }
+    }
+  },
+  "connect": {
+    "label": "Enchufar, paso a paso", "ask": "¿Qué tenés?", "mac": "Para que la computadora te escuche:", "never": "Nunca enchufes la guitarra directo en la salida de auriculares de la compu o del teléfono. No está hecha para esa señal.",
+    "amp": {
+      "name": "Un equipo (amplificador)", "s1": "Equipo apagado, o con el volumen en cero.", "s2": "El cable primero en la guitarra y después en la entrada del equipo que dice INPUT.", "s3": "Prendé el equipo, en un canal limpio y con poco GAIN.", "s4": "Volumen de la guitarra al máximo. Después subí el equipo de a poco, hasta que esté cómodo.",
+      "mac": "ponela a un metro más o menos del equipo, con sonido limpio y en un cuarto tranquilo. Con el micrófono que trae alcanza."
+    },
+    "mini": {
+      "name": "Un equipito con salida de auriculares", "s1": "Volumen en cero antes de conectar nada.", "s2": "El cable de la guitarra en INPUT.", "s3": "Prendelo y elegí el tipo CLEAN. Dejá el GAIN bajo.", "s4": "Subí el volumen despacio. Para no molestar a nadie, enchufá auriculares en PHONES: en la mayoría de estos equipos el parlante se apaga.",
+      "mac": "usá el parlante y el micrófono, como con cualquier equipo. Para ir directo por cable hace falta un adaptador de audio USB con entrada de línea, porque el USB del equipo suele ser solo para cargarlo. Fijate en el manual."
+    },
+    "interface": {
+      "name": "Una placa de audio", "s1": "Conectá la placa a la computadora por USB.", "s2": "El cable de la guitarra en la entrada, y poné esa entrada en INST o Hi-Z si tiene la opción.", "s3": "Dale fuerte a las cuerdas y subí la ganancia hasta que la luz esté verde y nunca roja.", "s4": "Los auriculares van en la placa, no en la computadora.",
+      "mac": "elegí la placa como entrada en los ajustes de sonido. Es la manera más limpia."
+    },
+    "nothing": {
+      "name": "Solo la guitarra", "s1": "Podés empezar hoy: para las primeras lecciones el equipo no es imprescindible.", "s2": "Sentate en un cuarto silencioso.", "s3": "Dale con la púa cerca del puente, donde el sonido es más claro.", "s4": "Cuando puedas, conseguí un equipito de práctica. Escucharte bien te hace aprender más rápido.",
+      "mac": "ponela bien cerca de las cuerdas. Alcanza para notas sueltas, pero suena bajito."
+    }
+  }
+}

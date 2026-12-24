@@ -10,6 +10,8 @@ export interface Settings {
   accent: Accent;
   tone: Tone;
   volume: number;
+  /** The guitar drawn in the lessons. */
+  guitar: string;
 }
 
 const KEY = 'guitar.settings';
@@ -31,6 +33,7 @@ function initial(): Settings {
     accent: saved.accent === 'cyan' || saved.accent === 'amber' ? saved.accent : 'gold',
     tone: saved.tone === 'drive' ? 'drive' : 'clean',
     volume: typeof saved.volume === 'number' && saved.volume >= 0 && saved.volume <= 1 ? saved.volume : 0.8,
+    guitar: typeof saved.guitar === 'string' ? saved.guitar : 'grg131dx',
   };
 }
 

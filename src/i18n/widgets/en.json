@@ -1,0 +1,181 @@
+{
+  "tap": {
+    "label": "Neck you can tap", "start": "Tap any string to hear it.", "open": "String {n}, open: nobody is pressing it.", "fretted": "String {n}, pressed at fret {fret}.",
+    "thickest": "It is the thickest one, and the lowest.", "thinnest": "It is the thinnest one, and the highest."
+  },
+  "decoder": {
+    "label": "Tab decoder", "tab": "Tab with eight notes", "start": "Tap a number on the six lines and see where it lives on the neck.",
+    "read": "Line {line} from the top, number {fret}.", "readLeft": "Line {line} from the top, number {fret}. On your left-handed neck it is mirrored, but the tab reads the same.",
+    "zero": "Zero means open: pick string {n} without pressing anything.", "press": "Press string {n} at fret {fret}, then pick it."
+  },
+  "press": {
+    "label": "Where to press", "slider": "Move the fingertip between the two frets", "far": "Far from the fret", "near": "On the fret", "play": "Pick the string",
+    "buzz": { "title": "It buzzes", "text": "The finger is too far back. The string rattles against the metal instead of resting on it." },
+    "hard": { "title": "It sounds, but it costs you", "text": "Halfway you need a lot of force, and the note still dies early. Move closer to the fret." },
+    "clean": { "title": "Clean", "text": "Just behind the fret, almost touching it. This is where a light press is enough." },
+    "over": { "title": "Muffled", "text": "The fingertip is on top of the metal and chokes the string. Go back a hair." }
+  },
+  "notes": {
+    "label": "Notes along a string", "string": "Choose a string", "on": "String {n}: {name}", "fret": "Fret {fret}",
+    "zero": "The open string. Move one fret at a time: each fret is a half step, the smallest jump in our music.",
+    "sharp": "One fret above {a}. The ♯ is read “sharp”: a half step higher.",
+    "twin": "{a} and {b} are neighbours: there is no sharp between them. It only happens twice, with E and F, and with B and C.",
+    "step": "A note with a plain name. Between most of these there is one fret with a sharp.",
+    "twelve": "Fret 12: the same note as the open string, but higher. From here on, everything repeats. That is why the neck has two dots there."
+  },
+  "power": {
+    "label": "Movable power chord", "goto": "Go to a chord", "slide": "Slide the shape along the neck",
+    "recipe": "The chord is named after the note under your index finger: {root}, on string {n}, fret {fret}. The other note is always one string thinner and two frets up.",
+    "open": "At fret 0 the open string does the job of the index finger, so one finger is enough."
+  },
+  "palm": {
+    "label": "Where the palm rests", "slider": "Slide the hand from the bridge towards the neck", "play": "Pick four times",
+    "open": { "title": "Open", "text": "The hand is behind the bridge and does not touch the strings. They ring freely." },
+    "mute": { "title": "Palm mute", "text": "The edge of the palm rests right where the strings leave the bridge. You still hear the note, short and thick." },
+    "dead": { "title": "Too far", "text": "The palm is over the strings and kills the note. Only a click is left. Go back towards the bridge." }
+  },
+  "chords": {
+    "label": "Chord you can touch", "pick": "Choose a chord", "strum": "Strum", "slow": "One string at a time", "lazy": "With a badly placed finger",
+    "all": "All six strings ring. The numbers are your fingers, and the zeros are open strings.",
+    "power": "Only two strings sound. The × marks the ones that must stay quiet.",
+    "skip": "The × marks the strings you do not play: {list}. Start your strum on the next one.",
+    "dead": "String {n} is dead: a neighbouring finger is brushing it. This is the most common beginner problem, and it is fixed by standing the fingers up on their tips."
+  },
+  "scale": {
+    "label": "Movable scale box", "slide": "Move the whole box", "play": "Play it upwards", "name": "{note} minor pentatonic",
+    "here": "This is the box you are going to play. The notes marked with a letter are the home note: end a phrase there and it sounds finished.",
+    "moved": "Same shape, same fingers, another home note. Learn it once and you have it in every key."
+  },
+  "moves": {
+    "pick": "Choose a move",
+    "picked": { "name": "Two picks", "text": "To compare: both notes are played with the pick." },
+    "hammerOn": { "name": "Hammer-on", "text": "Pick the first note, then drop another finger on the string like a little hammer. The second note sounds without the pick." },
+    "pullOff": { "name": "Pull-off", "text": "The opposite: both fingers are down, you pick, and you pull the higher one off with a small flick. The lower note sounds by itself." },
+    "slide": { "name": "Slide", "text": "Pick, and move the finger to another fret without letting go of the string." },
+    "bend": { "name": "Bend", "text": "Pick, and push the string sideways until the note climbs. Here it climbs two frets' worth." },
+    "vibrato": { "name": "Vibrato", "text": "Small, even bends that come and go, so that a long note seems to sing." }
+  },
+  "beat": {
+    "label": "One bar on a loop", "pick": "Choose a rhythm", "and": "&", "cell": "Beat {count}", "speed": "Speed: {bpm} beats per minute", "play": "Play the loop", "stop": "Stop",
+    "own": "Your own rhythm", "ownText": "You wrote this one. Say the numbers out loud while it plays.",
+    "whole": { "name": "Whole note", "text": "One note that lasts four beats. Pick once and wait." },
+    "half": { "name": "Half notes", "text": "Two beats each: on 1 and on 3." },
+    "quarter": { "name": "Quarter notes", "text": "One per beat: 1, 2, 3, 4. This is the one your foot taps." },
+    "eighth": { "name": "Eighth notes", "text": "Two per beat: 1 & 2 & 3 & 4 &. Down on the numbers, up on the “&”." },
+    "rock": { "name": "With gaps", "text": "The silences matter as much as the notes. Keep counting through them." },
+    "gallop": { "name": "Gallop", "text": "One long and two short on every beat: DUM da-da, DUM da-da, like a horse." }
+  },
+  "anatomy": {
+    "label": "Parts of the guitar", "parts": "Choose a part", "start": "Tap a part of the guitar", "startHelp": "This is a {guitar}. Tap the drawing or a name. If yours is a different one, choose it above.",
+    "headstock": { "name": "Headstock", "what": "The end of the neck, where the strings are wound.", "sound": "It does not change the sound. When someone says “tune the guitar”, this is where you go." },
+    "tuners": { "name": "Tuning pegs", "what": "Six little keys, one per string. Turning them tightens or loosens the string.", "sound": "Tighter sounds higher, looser sounds lower." },
+    "nut": { "name": "Nut", "what": "The small white bar with six slots, between the headstock and the neck.", "sound": "It is where an open string begins. On tabs it is fret 0." },
+    "neck": { "name": "Neck and fretboard", "what": "The long part you hold. Its front face, where you press, is the fretboard.", "sound": "The closer to the body you press, the higher the note." },
+    "frets": { "name": "Frets", "what": "The metal bars across the neck. The spaces are numbered from the nut: 1, 2, 3… The marks on 3, 5, 7, 9 and 12 are there so you do not get lost.", "sound": "Each fret raises the note one half step, the smallest jump in our music." },
+    "strings": { "name": "Strings", "what": "Six, from thick to thin. They are counted from the thinnest, 1, to the thickest, 6.", "sound": "Thick is low, thin is high. From 6 to 1 they are E, A, D, G, B, E." },
+    "body": { "name": "Body", "what": "The big piece of wood. It holds everything, and it rests on your leg.", "sound": "An electric guitar body is solid, so without an amp it is very quiet. The pickups do the work." },
+    "pickups": { "name": "Pickups", "what": "Magnets that notice how the string moves and turn it into electricity. They are microphones for metal. The wide double ones are humbuckers; the narrow ones are single-coils.", "sound": "The one near the neck sounds round and warm. The one near the bridge sounds bright and sharp." },
+    "selector": { "name": "Pickup selector", "what": "The switch that chooses which pickup is on.", "sound": "Towards the neck, warm. Towards the bridge, sharp: that is the usual one for rock rhythm. In between, mixtures." },
+    "volume": { "name": "Volume", "what": "How much signal goes out to the amp.", "sound": "At zero there is no sound at all. If your guitar is mute, look here first." },
+    "tone": { "name": "Tone", "what": "It takes away brightness as you turn it down.", "sound": "Fully open it bites. Closed, it sounds dark, as if under a blanket. Start with it open." },
+    "bridge": { "name": "Bridge", "what": "The metal piece on the body where the strings end.", "sound": "Resting the edge of your palm here mutes the strings. That is the sound of metal, and it has its own lesson." },
+    "jack": { "name": "Output jack", "what": "The hole where the cable goes in.", "sound": "Push the plug until it clicks. Always do it with the amp volume at zero, or it will thump." },
+    "demos": { "neckPickup": "Neck pickup", "bridgePickup": "Bridge pickup", "toneOpen": "Tone open", "toneClosed": "Tone closed", "volumeLow": "Turned down", "volumeFull": "Turned up", "fretUp": "Climb a few frets", "pegUp": "Tighten a string", "openString": "From 6 to 1" }
+  },
+  "guitars": {
+    "pick": "Choose your guitar", "since": "Made since {year}.", "starter": "A first guitar from Ibanez's affordable line.", "good": "Good at:", "watch": "Keep in mind:", "heard": "Where you have heard it:",
+    "hear": "Hear the difference", "source": "Where these facts come from", "note": "The drawings are ours, and simplified. The sound is made by this page: it shows the difference between wide and narrow pickups, not a recording of each guitar. Model names belong to their makers.",
+    "facts": { "pickups": "Pickups", "humbuckers": "{n} humbuckers (wide)", "singles": "{n} single-coils (narrow)", "scale": "String length", "inches": "{cm} cm ({inches} in)", "frets": "Frets", "bridge": "Bridge", "fixed": "Fixed", "tremolo": "With tremolo arm" },
+    "grg131dx": {
+      "about": "All black, with red shark teeth on the neck. It has the shape people call a “superstrat”: deep cuts that let your hand reach the last frets.",
+      "good": "rock and metal. Two wide pickups that stay quiet with distortion, and a fixed bridge that makes tuning simple, which is a gift for a beginner.",
+      "watch": "it has 24 frets and a five-way switch, and you need almost none of that yet. Put the switch all the way towards the bridge and forget it for a few weeks.",
+      "heard": "guitars of this family are all over modern rock and metal."
+    },
+    "stratocaster": {
+      "about": "The shape most people draw when they draw an electric guitar. Three narrow pickups and a body carved to fit against yours.",
+      "good": "clear, glassy sounds: funk, blues, pop and classic rock.",
+      "watch": "narrow pickups hum a little when there is a lot of distortion, and a bridge with an arm takes more patience to tune.",
+      "heard": "Jimi Hendrix, David Gilmour with Pink Floyd, and Mark Knopfler."
+    },
+    "les-paul": {
+      "about": "A thick mahogany body with a carved maple top and a single cut at the bottom of the neck.",
+      "good": "fat riffs and notes that last. It is the big sound of classic rock.",
+      "watch": "it is usually heavy, so use a wide strap. And with only one cut, the last frets are harder to reach.",
+      "heard": "Jimmy Page with Led Zeppelin, and Slash with Guns N' Roses."
+    },
+    "telecaster": {
+      "about": "A plank with two pickups, and proud of it. It was one of the first solid electric guitars to sell in large numbers, and it has hardly changed.",
+      "good": "a bright, cutting sound: country, soul, punk and rock rhythm. It is simple and tough.",
+      "watch": "the back is flat, without curves for your ribs, and its narrow pickups also hum with a lot of distortion.",
+      "heard": "Muddy Waters, Steve Cropper on many soul records, and James Burton."
+    },
+    "sg": {
+      "about": "Two little horns and a thin body. It came out in 1961 as the new Les Paul, and ended up with a name of its own.",
+      "good": "hard rock. The wide pickups of a Les Paul in a thinner body, with easy access to the high frets.",
+      "watch": "because the body is light, on many of them the neck tends to drop when you let go. A strap that does not slip helps.",
+      "heard": "Angus Young with AC/DC, and Tony Iommi with Black Sabbath, the inventor of half of heavy metal."
+    },
+    "flying-v": {
+      "about": "A letter V with strings. In 1958 it looked so strange that fewer than a hundred were made in the first run. Later, hard rock and metal adopted it.",
+      "good": "being looked at, and for thick rock sounds. The high frets are completely free.",
+      "watch": "it is awkward sitting down: put the V around your right leg, or play standing up. As a first guitar, it is not the easiest.",
+      "heard": "Albert King, one of the great names of blues, played one from the start."
+    }
+  },
+  "mic": { "start": "Listen to my guitar", "asking": "Waiting for permission…", "stop": "Stop listening", "denied": "The browser did not give us the microphone. Allow it with the icon next to the address, and try again.", "missing": "No microphone was found on this device." },
+  "tuner": {
+    "label": "Tuner", "good": "In tune", "low": "Too low: tighten a little", "high": "Too high: loosen a little", "string": "String {n}", "auto": "Detect the string by itself", "tones": "Or tune by ear: tap a string to hear how it should sound."
+  },
+  "peg": { "label": "Practice peg", "loosen": "Loosen", "tighten": "Tighten", "yours": "Your string", "goal": "The goal" },
+  "check": {
+    "label": "Sound check", "idle": "Turn on the microphone, put the computer near the amp and pick a string.",
+    "silent": "Silence. Pick a string. If nothing moves, check the volumes on the guitar and the amp.", "faint": "I hear something, but very faint. Turn up a little, or come closer.",
+    "good": "Good level. I hear you well.", "loud": "Too loud: it distorts on the way in. Turn down a little.", "last": "Last note I recognised: {note}"
+  },
+  "posture": {
+    "label": "Sitting with the guitar",
+    "back": { "name": "Back", "text": "Straight but not stiff. Bring the guitar to you, not your body to the guitar. If you bend over to look at the strings, your back will complain within twenty minutes." },
+    "thigh": { "name": "Leg", "text": "The curve of the body rests on the leg on your picking side. Use a chair without armrests." },
+    "neck": { "name": "Neck angle", "text": "A little upwards, never drooping towards the floor. It frees your wrist." },
+    "shoulder": { "name": "Shoulders", "text": "Loose and level. If one is up by your ear, breathe out and let it drop." },
+    "wrist": { "name": "Wrist", "text": "Almost straight. The thumb rests behind the neck and does not squeeze: the neck is held up by your leg and your other arm, not by this hand." },
+    "arm": { "name": "Picking arm", "text": "The forearm rests on the edge of the body, and the hand falls by itself over the strings, between the pickups." }
+  },
+  "grip": {
+    "label": "How to hold the pick", "steps": "Steps", "step": "Step {n}", "one": "Curl your index finger as if it were pulling a trigger, with the hand loose.",
+    "two": "Lay the pick on the side of the last joint, with the tip pointing at the strings.", "three": "Close with the thumb on top, flat. Just enough so that it does not fall: if your thumb turns white, it is too much.",
+    "tip": "How much tip shows", "little": "Too little: your fingers will brush the strings.", "right": "That is it: a few millimetres.", "much": "Too much: it bends, catches and flies away."
+  },
+  "fingers": {
+    "label": "Finger numbers", "f1": "index", "f2": "middle", "f3": "ring", "f4": "little finger",
+    "about1": "The strongest guide. It usually marks where the hand is.", "about2": "The one next to it. Strong and obedient from the first day.", "about3": "It takes a while to wake up. It does a lot of work in rock.", "about4": "The weakest at first. Do not hide it: in a month it will surprise you."
+  },
+  "signal": {
+    "label": "The path of the sound", "pick": "Hear the same strings three ways", "string": "String", "pickup": "Pickup", "cable": "Cable", "amp": "Amp", "ear": "Your ear",
+    "modes": {
+      "unplugged": { "name": "Unplugged", "text": "Only the bare string. It is enough to practise at night, but it is not the sound you have in your head." },
+      "clean": { "name": "Amp, clean", "text": "The pickup turns the movement into electricity, the cable carries it and the amp makes it loud." },
+      "drive": { "name": "Amp, distorted", "text": "The amp is pushed until the sound breaks up. It gets thicker and lasts longer, and it also amplifies every mistake." }
+    }
+  },
+  "connect": {
+    "label": "Plug in, step by step", "ask": "What do you have?", "mac": "So that the computer hears you:", "never": "Never plug the guitar straight into the headphone socket of a computer or phone. It is not made for that signal.",
+    "amp": {
+      "name": "An amp", "s1": "Amp off, or with its volume at zero.", "s2": "Cable into the guitar first, then into the amp input marked INPUT.", "s3": "Turn the amp on, on a clean channel, with GAIN low.", "s4": "Guitar volume fully up. Then raise the amp little by little, until it is comfortable.",
+      "mac": "put it a metre or so from the amp, on a clean sound, in a quiet room. The built-in microphone is enough."
+    },
+    "mini": {
+      "name": "A small amp with a headphone output", "s1": "Volume at zero before connecting anything.", "s2": "Guitar cable into INPUT.", "s3": "Turn it on and choose the CLEAN type. Leave GAIN low.", "s4": "Raise the volume slowly. For silence at home, plug headphones into PHONES: on most of these amps the speaker turns off.",
+      "mac": "use the speaker and the microphone, as with any amp. For a direct cable you need a USB audio adapter with a line input, because the amp's USB socket is usually only for charging. Check your manual."
+    },
+    "interface": {
+      "name": "An audio interface", "s1": "Connect the interface to the computer by USB.", "s2": "Guitar cable into its input, and switch that input to INST or Hi-Z if it has the option.", "s3": "Pick hard and raise the input gain until the light is green and never red.", "s4": "Headphones into the interface, not into the computer.",
+      "mac": "choose the interface as the input in the sound settings. It is the cleanest way."
+    },
+    "nothing": {
+      "name": "Just the guitar", "s1": "You can start today: for the first lessons an amp is not essential.", "s2": "Sit in a quiet room.", "s3": "Pick near the bridge, where the sound is clearer.", "s4": "When you can, get a small practice amp. Hearing yourself well makes you learn faster.",
+      "mac": "bring it very close to the strings. It is enough for single notes, but quiet."
+    }
+  }
+}

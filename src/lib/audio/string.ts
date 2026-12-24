@@ -10,6 +10,8 @@ export interface StringOptions {
   /** Set in motion by the fretting hand (hammer-on, pull-off, slide), so without a pick attack. */
   soft?: boolean;
   pickup?: Pickup;
+  /** A humbucker listens at two places side by side, which rounds off the top. */
+  double?: boolean;
 }
 
 /** Repeatable noise, so the same note always sounds the same. */
@@ -31,7 +33,7 @@ const PICKUP_AT: Record<Pickup, number> = { neck: 0.24, bridge: 0.07 };
  * in the loop makes the high harmonics die first, as they do on a real string.
  */
 export function renderString(midi: number, sampleRate: number, seconds: number, options: StringOptions = {}): Float32Array<ArrayBuffer> {
-  const { damping = 'open', soft = false, pickup = 'bridge' } = options;
+  const { damping = 'open', soft = false, pickup = 'bridge', double = false } = options;
   const period = sampleRate / hzOf(midi);
   const out = new Float32Array(Math.ceil(seconds * sampleRate));
 
@@ -77,7 +79,8 @@ export function renderString(midi: number, sampleRate: number, seconds: number, 
 
   // A pickup hears nothing from harmonics that stand still above it.
   const gap = Math.max(1, Math.round(period * PICKUP_AT[pickup] * 2));
-  for (let i = out.length - 1; i >= gap; i--) out[i] = out[i] - 0.75 * out[i - gap];
+  const second = double ? Math.round(period * (PICKUP_AT[pickup] + 0.045) * 2) : gap;
+  for (let i = out.length - 1; i >= second; i--) out[i] = out[i] - 0.375 * (out[i - gap] + out[i - second]);
 
   let peak = 0;
   for (const value of out) peak = Math.max(peak, Math.abs(value));

@@ -5,10 +5,14 @@
   "nav": {
     "label": "Main",
     "home": "Lessons",
-    "skip": "Skip to content"
+    "skip": "Skip to content",
+    "player": "Player",
+    "tuner": "Tuner",
+    "theory": "Theory toys",
+    "words": "Words"
   },
   "settings": {
-    "title": "Settings",
+    "title": "Menu and settings",
     "language": "Language",
     "light": "Lighting",
     "accents": {
@@ -32,11 +36,22 @@
     "map": "21 lessons, 21 frets",
     "mapHelp": "An electric guitar neck has about 21 frets, the metal bars across it. This course has one lesson per fret. The strings light up as you move along the neck.",
     "stage": "Stage {n}: {name}",
-    "done": "Done"
+    "done": "Done",
+    "tools": "At any time"
   },
   "lesson": {
     "number": "Lesson {n} of {total}",
-    "writing": "This lesson is being written right now."
+    "practice": "Now play it",
+    "end": "End of the lesson",
+    "around": "Previous and next lesson",
+    "notDone": "Is that it?",
+    "notDoneText": "Answer the two questions and the lesson is ticked off by itself. You can also do it by hand and come back whenever you like.",
+    "doneTitle": "Lesson done",
+    "doneText": "One more fret lit. If it does not come out clean yet, that is normal: come back to it tomorrow for five minutes.",
+    "markDone": "Mark as done",
+    "undo": "Mark as not done",
+    "next": "Next: {title}",
+    "finish": "See my whole neck lit up"
   },
   "neck": {
     "live": "The neck, with the notes being played",
@@ -82,5 +97,87 @@
     "title": "Nothing on this fret",
     "text": "That page does not exist, or its link is broken.",
     "home": "Back to the lessons"
+  },
+  "quiz": {
+    "title": "Two questions",
+    "help": "No grades and no hurry. If you miss, try again.",
+    "tapped": "That is string {string}, fret {fret}: {note}.",
+    "part": "That is: {part}.",
+    "listen": "Listen"
+  },
+  "tutor": {
+    "title": "Practise with the tutor",
+    "score": "The tutor game listens to your real guitar, waits for you, and tells you which note to fix.",
+    "tuner": "The game has its own tuner, and checks it before you play.",
+    "audio": "In the game, this same test chooses the input and measures the delay of your computer.",
+    "camera": "In the game, the camera shows you whether the whole neck is in view.",
+    "open": "Open this lesson in the game",
+    "install": "It only opens if the game is running on this computer.",
+    "how": "How to install it"
+  },
+  "studio": {
+    "title": "Player",
+    "help": "Any exercise in the course, or a score of your own. You can also open the ones the tutor game makes.",
+    "choose": "What do we play?",
+    "mine": "Mine",
+    "course": "From the course",
+    "import": "Open a file",
+    "forget": "Remove from my list",
+    "notKept": "It opened, but this browser has no room to remember it. Keep the file.",
+    "draft": "This is an automatic transcription, a draft. Notes marked with ? are the doubtful ones.",
+    "problems": {
+      "big": "That file is too big to be a score.",
+      "json": "That file is not a score. We need a .json made by this site or by the tutor game.",
+      "version": "That score uses a newer format than this page understands.",
+      "invalid": "The score has an error, so we did not open it."
+    },
+    "save": "Take it with you",
+    "saveHelp": "The score opens in the tutor game. The text tab can be read anywhere. MIDI works in other music programs.",
+    "json": "Score (.json)",
+    "text": "Text tab (.txt)"
+  },
+  "video": {
+    "title": "With a YouTube video",
+    "help": "The tab follows the video. It only fits if the score belongs to that same recording.",
+    "label": "Address of the video",
+    "add": "Add",
+    "wrong": "That does not look like a YouTube address.",
+    "failed": "The video could not be opened. It may not allow being played outside YouTube.",
+    "align": "Pause the video exactly where bar 1 begins and press the button. Then fine-tune.",
+    "here": "Bar 1 starts here",
+    "earlier": "A little earlier",
+    "later": "A little later",
+    "remove": "Remove the video"
+  },
+  "tools": {
+    "tunerHelp": "Tune before every session. It takes a minute, and everything you play afterwards sounds better.",
+    "firstTime": "First time?",
+    "tunerLesson": "Do the tuning lesson",
+    "theoryHelp": "Theory is what explains why something sounds good. Here it is played with, not studied.",
+    "wordsHelp": "Every guitar word in the course, explained in one sentence, with its name in Spanish.",
+    "tab": {
+      "title": "Tab decoder",
+      "text": "Six lines and some numbers. Tap each one and find it on the neck."
+    },
+    "beat": {
+      "title": "Beat grid",
+      "text": "One bar in sixteen little squares. Switch them on and invent a rhythm."
+    },
+    "notes": {
+      "title": "The notes on the neck",
+      "text": "Going up one fret goes up a [[halfStep|half step]]. Look where there is no sharp, and what happens at fret 12."
+    },
+    "power": {
+      "title": "Movable power chords",
+      "text": "One shape and twelve chords. Look for E5, G5, A5 and C5."
+    },
+    "chords": {
+      "title": "Open chords",
+      "text": "Touch them string by string, and hear what a finger in the way does."
+    },
+    "scale": {
+      "title": "The rock scale",
+      "text": "The box of the solos. Move it and see which note is home."
+    }
   }
 }

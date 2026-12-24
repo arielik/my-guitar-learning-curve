@@ -8,6 +8,7 @@
     "import/no-unassigned-import": "off",
     "no-shadow": "off",
     "react/exhaustive-effect-dependencies": "off",
+    "react/no-unstable-nested-components": ["warn", { "allowAsProps": true }],
     "jsx-a11y/prefer-tag-over-role": "off",
     "jsx-a11y/label-has-associated-control": ["error", { "depth": 5 }]
   }
