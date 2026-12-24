@@ -1,0 +1,20 @@
+{
+  "site": { "name": "Guitar from zero" },
+  "nav": { "label": "Main", "home": "Lessons", "skip": "Skip to content" },
+  "settings": {
+    "title": "Settings", "language": "Language", "light": "Lighting",
+    "accents": { "gold": "Neon gold", "cyan": "Cyber cyan", "amber": "Amp tube amber" },
+    "lefty": "Left-handed", "leftyHelp": "Mirrors every drawing of the neck.", "volume": "Volume"
+  },
+  "home": {
+    "title": "Never held a guitar? Good. Start here.",
+    "intro": "21 short lessons take you from “which end is up” to playing a whole rock song. Tap, listen and try, one small thing at a time.",
+    "fresh": "Your first lesson", "count": "{done} of {total} lessons done. Next up:", "finished": "All 21 done. Play it louder:",
+    "start": "Start lesson 1", "continue": "Continue", "again": "Play the final boss again",
+    "map": "21 lessons, 21 frets", "mapHelp": "An electric guitar neck has about 21 frets, the metal bars across it. This course has one lesson per fret. The strings light up as you move along the neck.",
+    "stage": "Stage {n}: {name}", "done": "Done"
+  },
+  "lesson": { "number": "Lesson {n} of {total}", "writing": "This lesson is being written right now." },
+  "footer": { "privacy": "Your progress is saved only in this browser. No account, no tracking.", "code": "Code of this site", "game": "The tutor game" },
+  "notFound": { "title": "Nothing on this fret", "text": "That page does not exist, or its link is broken.", "home": "Back to the lessons" }
+}

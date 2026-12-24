@@ -1,0 +1,20 @@
+{
+  "site": { "name": "Guitarra desde cero" },
+  "nav": { "label": "Principal", "home": "Lecciones", "skip": "Ir al contenido" },
+  "settings": {
+    "title": "Ajustes", "language": "Idioma", "light": "Luces",
+    "accents": { "gold": "Dorado neón", "cyan": "Cian cyber", "amber": "Ámbar valvular" },
+    "lefty": "Soy zurdo o zurda", "leftyHelp": "Da vuelta todos los dibujos del mástil.", "volume": "Volumen"
+  },
+  "home": {
+    "title": "¿Nunca agarraste una guitarra? Mejor. Es acá.",
+    "intro": "21 lecciones cortas para ir de “¿de qué lado se agarra?” a tocar un tema de rock entero. Tocá, escuchá y probá, de a una cosa por vez.",
+    "fresh": "Tu primera lección", "count": "Llevás {done} de {total} lecciones. Ahora viene:", "finished": "Terminaste las 21. Dale otra vez, más fuerte:",
+    "start": "Empezar la lección 1", "continue": "Seguir", "again": "Volver al jefe final",
+    "map": "21 lecciones, 21 trastes", "mapHelp": "El mástil de una guitarra eléctrica tiene unos 21 trastes, que son las barritas de metal que lo cruzan. Este curso tiene una lección por traste. Las cuerdas se van encendiendo a medida que avanzás.",
+    "stage": "Etapa {n}: {name}", "done": "Terminada"
+  },
+  "lesson": { "number": "Lección {n} de {total}", "writing": "Esta lección se está escribiendo en este momento." },
+  "footer": { "privacy": "Tu progreso queda guardado solo en este navegador. Sin cuenta y sin rastreo.", "code": "Código de este sitio", "game": "El juego tutor" },
+  "notFound": { "title": "En este traste no hay nada", "text": "Esa página no existe o el enlace está roto.", "home": "Volver a las lecciones" }
+}
