@@ -1,20 +1,86 @@
 {
-  "site": { "name": "Guitarra desde cero" },
-  "nav": { "label": "Principal", "home": "Lecciones", "skip": "Ir al contenido" },
+  "site": {
+    "name": "Guitarra desde cero"
+  },
+  "nav": {
+    "label": "Principal",
+    "home": "Lecciones",
+    "skip": "Ir al contenido"
+  },
   "settings": {
-    "title": "Ajustes", "language": "Idioma", "light": "Luces",
-    "accents": { "gold": "Dorado neón", "cyan": "Cian cyber", "amber": "Ámbar valvular" },
-    "lefty": "Soy zurdo o zurda", "leftyHelp": "Da vuelta todos los dibujos del mástil.", "volume": "Volumen"
+    "title": "Ajustes",
+    "language": "Idioma",
+    "light": "Luces",
+    "accents": {
+      "gold": "Dorado neón",
+      "cyan": "Cian cyber",
+      "amber": "Ámbar valvular"
+    },
+    "lefty": "Soy zurdo o zurda",
+    "leftyHelp": "Da vuelta todos los dibujos del mástil.",
+    "volume": "Volumen"
   },
   "home": {
     "title": "¿Nunca agarraste una guitarra? Mejor. Es acá.",
     "intro": "21 lecciones cortas para ir de “¿de qué lado se agarra?” a tocar un tema de rock entero. Tocá, escuchá y probá, de a una cosa por vez.",
-    "fresh": "Tu primera lección", "count": "Llevás {done} de {total} lecciones. Ahora viene:", "finished": "Terminaste las 21. Dale otra vez, más fuerte:",
-    "start": "Empezar la lección 1", "continue": "Seguir", "again": "Volver al jefe final",
-    "map": "21 lecciones, 21 trastes", "mapHelp": "El mástil de una guitarra eléctrica tiene unos 21 trastes, que son las barritas de metal que lo cruzan. Este curso tiene una lección por traste. Las cuerdas se van encendiendo a medida que avanzás.",
-    "stage": "Etapa {n}: {name}", "done": "Terminada"
+    "fresh": "Tu primera lección",
+    "count": "Llevás {done} de {total} lecciones. Ahora viene:",
+    "finished": "Terminaste las 21. Dale otra vez, más fuerte:",
+    "start": "Empezar la lección 1",
+    "continue": "Seguir",
+    "again": "Volver al jefe final",
+    "map": "21 lecciones, 21 trastes",
+    "mapHelp": "El mástil de una guitarra eléctrica tiene unos 21 trastes, que son las barritas de metal que lo cruzan. Este curso tiene una lección por traste. Las cuerdas se van encendiendo a medida que avanzás.",
+    "stage": "Etapa {n}: {name}",
+    "done": "Terminada"
   },
-  "lesson": { "number": "Lección {n} de {total}", "writing": "Esta lección se está escribiendo en este momento." },
-  "footer": { "privacy": "Tu progreso queda guardado solo en este navegador. Sin cuenta y sin rastreo.", "code": "Código de este sitio", "game": "El juego tutor" },
-  "notFound": { "title": "En este traste no hay nada", "text": "Esa página no existe o el enlace está roto.", "home": "Volver a las lecciones" }
+  "lesson": {
+    "number": "Lección {n} de {total}",
+    "writing": "Esta lección se está escribiendo en este momento."
+  },
+  "neck": {
+    "live": "El mástil, con las notas que están sonando",
+    "keys": "Usá las flechas para moverte y Enter para tocar.",
+    "spot": "cuerda {string}, traste {fret}"
+  },
+  "picking": {
+    "label": "La mano de la púa moviéndose sobre las cuerdas",
+    "down": "Abajo",
+    "up": "Arriba",
+    "none": "Sin púa: la hace la otra mano",
+    "palm": "palma apoyada",
+    "mirror": "Como en un espejo"
+  },
+  "player": {
+    "play": "Reproducir",
+    "pause": "Pausa",
+    "restart": "Volver al principio",
+    "metronome": "Metrónomo",
+    "countIn": "Cuenta previa",
+    "tone": "Sonido",
+    "tones": {
+      "clean": "Limpio",
+      "drive": "Con distorsión"
+    },
+    "speed": "Velocidad",
+    "sections": "Partes del tema",
+    "bars": "Compases para repetir",
+    "barN": "Compás {n}",
+    "silence": "silencio",
+    "loopHelp": "Tocá un compás para repetirlo. Tocá otro y se repite todo lo que hay en el medio.",
+    "loopOne": "Repitiendo el compás {n}. Tocá otro para sumar más.",
+    "loopMany": "Repitiendo del compás {from} al {to}.",
+    "loopOff": "Dejar de repetir",
+    "tabLabel": "Tablatura. Arrastrala para moverte, o usá las flechas para ir de nota en nota."
+  },
+  "footer": {
+    "privacy": "Tu progreso queda guardado solo en este navegador. Sin cuenta y sin rastreo.",
+    "code": "Código de este sitio",
+    "game": "El juego tutor"
+  },
+  "notFound": {
+    "title": "En este traste no hay nada",
+    "text": "Esa página no existe o el enlace está roto.",
+    "home": "Volver a las lecciones"
+  }
 }

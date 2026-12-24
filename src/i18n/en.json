@@ -1,20 +1,86 @@
 {
-  "site": { "name": "Guitar from zero" },
-  "nav": { "label": "Main", "home": "Lessons", "skip": "Skip to content" },
+  "site": {
+    "name": "Guitar from zero"
+  },
+  "nav": {
+    "label": "Main",
+    "home": "Lessons",
+    "skip": "Skip to content"
+  },
   "settings": {
-    "title": "Settings", "language": "Language", "light": "Lighting",
-    "accents": { "gold": "Neon gold", "cyan": "Cyber cyan", "amber": "Amp tube amber" },
-    "lefty": "Left-handed", "leftyHelp": "Mirrors every drawing of the neck.", "volume": "Volume"
+    "title": "Settings",
+    "language": "Language",
+    "light": "Lighting",
+    "accents": {
+      "gold": "Neon gold",
+      "cyan": "Cyber cyan",
+      "amber": "Amp tube amber"
+    },
+    "lefty": "Left-handed",
+    "leftyHelp": "Mirrors every drawing of the neck.",
+    "volume": "Volume"
   },
   "home": {
     "title": "Never held a guitar? Good. Start here.",
     "intro": "21 short lessons take you from “which end is up” to playing a whole rock song. Tap, listen and try, one small thing at a time.",
-    "fresh": "Your first lesson", "count": "{done} of {total} lessons done. Next up:", "finished": "All 21 done. Play it louder:",
-    "start": "Start lesson 1", "continue": "Continue", "again": "Play the final boss again",
-    "map": "21 lessons, 21 frets", "mapHelp": "An electric guitar neck has about 21 frets, the metal bars across it. This course has one lesson per fret. The strings light up as you move along the neck.",
-    "stage": "Stage {n}: {name}", "done": "Done"
+    "fresh": "Your first lesson",
+    "count": "{done} of {total} lessons done. Next up:",
+    "finished": "All 21 done. Play it louder:",
+    "start": "Start lesson 1",
+    "continue": "Continue",
+    "again": "Play the final boss again",
+    "map": "21 lessons, 21 frets",
+    "mapHelp": "An electric guitar neck has about 21 frets, the metal bars across it. This course has one lesson per fret. The strings light up as you move along the neck.",
+    "stage": "Stage {n}: {name}",
+    "done": "Done"
   },
-  "lesson": { "number": "Lesson {n} of {total}", "writing": "This lesson is being written right now." },
-  "footer": { "privacy": "Your progress is saved only in this browser. No account, no tracking.", "code": "Code of this site", "game": "The tutor game" },
-  "notFound": { "title": "Nothing on this fret", "text": "That page does not exist, or its link is broken.", "home": "Back to the lessons" }
+  "lesson": {
+    "number": "Lesson {n} of {total}",
+    "writing": "This lesson is being written right now."
+  },
+  "neck": {
+    "live": "The neck, with the notes being played",
+    "keys": "Use the arrow keys to move and Enter to play.",
+    "spot": "string {string}, fret {fret}"
+  },
+  "picking": {
+    "label": "The picking hand moving over the strings",
+    "down": "Down",
+    "up": "Up",
+    "none": "No pick: the other hand does it",
+    "palm": "palm on the strings",
+    "mirror": "As in a mirror"
+  },
+  "player": {
+    "play": "Play",
+    "pause": "Pause",
+    "restart": "Back to the start",
+    "metronome": "Metronome",
+    "countIn": "Count-in",
+    "tone": "Sound",
+    "tones": {
+      "clean": "Clean",
+      "drive": "Distorted"
+    },
+    "speed": "Speed",
+    "sections": "Parts of the piece",
+    "bars": "Bars to repeat",
+    "barN": "Bar {n}",
+    "silence": "silence",
+    "loopHelp": "Tap a bar to repeat it. Tap a second one to repeat everything in between.",
+    "loopOne": "Repeating bar {n}. Tap another bar to add more.",
+    "loopMany": "Repeating bars {from} to {to}.",
+    "loopOff": "Stop repeating",
+    "tabLabel": "Tab. Drag to move through it, or use the arrow keys to go from note to note."
+  },
+  "footer": {
+    "privacy": "Your progress is saved only in this browser. No account, no tracking.",
+    "code": "Code of this site",
+    "game": "The tutor game"
+  },
+  "notFound": {
+    "title": "Nothing on this fret",
+    "text": "That page does not exist, or its link is broken.",
+    "home": "Back to the lessons"
+  }
 }
